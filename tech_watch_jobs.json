@@ -12,10 +12,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-30",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Equifax",
@@ -24,16 +24,16 @@
     "location": "USA - Georgia - Alpharetta - 30005",
     "url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
     "source": "workday",
-    "posted_date": "2026-10-27",
+    "posted_date": "2026-10-28",
     "metro": "Atlanta",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-22",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Equifax",
@@ -42,16 +42,16 @@
     "location": "USA - Georgia - Alpharetta - 30005",
     "url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-Big-Data-_J00179185",
     "source": "workday",
-    "posted_date": "2026-10-27",
+    "posted_date": "2026-10-28",
     "metro": "Atlanta",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-22",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "FanDuel",
@@ -132,16 +132,16 @@
     "location": "Charlotte",
     "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/Charlotte/Platform-Engineer-IV_JR6886",
     "source": "workday",
-    "posted_date": "2026-10-26",
+    "posted_date": "2026-10-28",
     "metro": "Charlotte",
     "sector": "Finance",
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "DRW",
@@ -192,10 +192,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "Northern Trust",
@@ -210,10 +210,10 @@
     "pay_min": 114500,
     "pay_max": 194700,
     "pay_period": "year",
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "Robert Half",
@@ -229,24 +229,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-10-05",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Franklin Templeton",
-    "id": "phenom-careers.franklintempleton.com-FTGFTMUS869238EXTERNALENUS",
-    "title": "Data Engineer",
-    "location": "Baltimore, Maryland, United States of America",
-    "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Baltimore-Maryland-United-States-of-America/Data-Engineer_869238",
-    "source": "phenom",
-    "posted_date": "2026-11-04",
-    "metro": "DC / Virginia",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-06",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -408,10 +390,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -426,27 +408,9 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Carlyle",
-    "id": "wd-carlyle-Carlyle-/job/New-York-NY/Data-Engineer_R-00280",
-    "title": "Data Engineer",
-    "location": "New York, NY",
-    "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Data-Engineer_R-00280",
-    "source": "workday",
-    "posted_date": "2026-10-27",
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
     "repost_count": 0,
     "orig_first_seen": null,
-    "first_seen": "2026-09-27",
+    "first_seen": "2026-11-16",
     "is_new": false
   },
   {
@@ -876,10 +840,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Cohere",
@@ -955,6 +919,24 @@
   },
   {
     "firm": "HPE",
+    "id": "phenom-careers.hpe.com-HPE1US1213202EXTERNALENUS",
+    "title": "AI Data Foundation Research Engineer",
+    "location": "Ft. Collins, Colorado, United States of America",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/AI-Data-Foundation-Research-Engineer_1213202",
+    "source": "phenom",
+    "posted_date": "2026-10-05",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": 132500,
+    "pay_max": 252500,
+    "pay_period": "year",
+    "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "HPE",
     "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
     "title": "Business Systems & Data Engineer",
     "location": "Chippewa Falls, Wisconsin, United States of America",
@@ -1014,16 +996,16 @@
     "location": "USA - Philadelphia - Pennsylvania",
     "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Philadelphia---Pennsylvania/Data-Software-Engineer_R0026752",
     "source": "workday",
-    "posted_date": "2026-10-26",
+    "posted_date": "2026-10-28",
     "metro": "Other US",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Nous Research",
@@ -1291,6 +1273,24 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Truist Securities",
+    "id": "phenom-careers.truist.com-TBJTBFUSR0120705EXTERNALENUS",
+    "title": "Data Transmission Infrastructure Engineer",
+    "location": "Raleigh, North Carolina, USA",
+    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC/Data-Transmission-Infrastructure-Engineer_R0120705",
+    "source": "phenom",
+    "posted_date": "2026-11-10",
+    "metro": "Other US",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-10-13",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -2104,42 +2104,6 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "NVIDIA",
-    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Data-Application-Engineer--Enterprise-Data-Management_JR2024551",
-    "title": "Data Application Engineer, Enterprise Data Management",
-    "location": "US, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Data-Application-Engineer--Enterprise-Data-Management_JR2024551",
-    "source": "workday",
-    "posted_date": "2026-11-25",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-27",
-    "is_new": false
-  },
-  {
-    "firm": "NVIDIA",
-    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2013016",
-    "title": "Product Data Operations Engineering Systems Analyst",
-    "location": "US, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2013016",
-    "source": "workday",
-    "posted_date": "2026-11-25",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-26",
-    "is_new": false
   },
   {
     "firm": "OpenAI",
