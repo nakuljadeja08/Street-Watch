@@ -153,23 +153,6 @@
     "is_new": false
   },
   {
-    "firm": "Cantor Fitzgerald",
-    "id": "oracle-hdow.fa.us6.oraclecloud.com-250402",
-    "title": "Data Management Analyst",
-    "location": "Chicago, IL, United States",
-    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250402",
-    "source": "oracle",
-    "posted_date": "2026-10-30",
-    "metro": "Chicago",
-    "pay_min": 60000,
-    "pay_max": 100000,
-    "pay_period": "year",
-    "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Citi",
     "id": "citi-103529627680",
     "title": "Client Services Associate",
@@ -630,23 +613,6 @@
   },
   {
     "firm": "JPMorgan Chase",
-    "id": "oracle-jpmc.fa.oraclecloud.com-210805156",
-    "title": "J.P. Morgan Wealth Management - Private Client Investment Associate - Winnetka, IL",
-    "location": "Winnetka, IL, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805156",
-    "source": "oracle",
-    "posted_date": "2026-10-30",
-    "metro": "Chicago",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "JPMorgan Chase",
     "id": "oracle-jpmc.fa.oraclecloud.com-210809018",
     "title": "J.P. Morgan Wealth Management - Private Client Investment Associate Team Leader - Chicago, IL",
     "location": "Chicago, IL, United States",
@@ -878,10 +844,10 @@
     "pay_min": 135000,
     "pay_max": 225000,
     "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-20",
+    "is_new": false
   },
   {
     "firm": "Robert Half",
@@ -1269,10 +1235,10 @@
     "pay_min": 96918,
     "pay_max": 155069,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Franklin Templeton",
@@ -1655,7 +1621,7 @@
     "location": "Irvine, CA",
     "url": "https://www.roberthalf.com/us/en/job/irvine-ca/financial-analyst/00350-0013537209-usen",
     "source": "roberthalf",
-    "posted_date": "2026-11-04",
+    "posted_date": "2026-11-30",
     "metro": "Los Angeles",
     "pay_min": null,
     "pay_max": null,
@@ -1983,10 +1949,10 @@
     "pay_min": 100000,
     "pay_max": 140000,
     "pay_period": "year",
-    "first_seen": "2026-11-21",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-21",
+    "is_new": false
   },
   {
     "firm": "BlackRock",
@@ -2137,23 +2103,6 @@
     "pay_max": 137500,
     "pay_period": "year",
     "first_seen": "2026-11-24",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "BlackRock",
-    "id": "blackrock-102651162528",
-    "title": "Java Developer, Software Engineering, Associate\u2013 Regulatory Reporting",
-    "location": "New York, NY",
-    "url": "https://careers.blackrock.com/job/new-york/java-developer-software-engineering-associate-regulatory-reporting/45831/102651162528",
-    "source": "blackrock",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": 132500,
-    "pay_max": 162000,
-    "pay_period": "year",
-    "first_seen": "2026-10-31",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -2670,23 +2619,6 @@
   },
   {
     "firm": "Cantor Fitzgerald",
-    "id": "oracle-hdow.fa.us6.oraclecloud.com-250404",
-    "title": "Associate, Software Developer",
-    "location": "New York, NY, United States",
-    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250404",
-    "source": "oracle",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": 110000,
-    "pay_max": 136000,
-    "pay_period": "year",
-    "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Cantor Fitzgerald",
     "id": "oracle-hdow.fa.us6.oraclecloud.com-250437",
     "title": "Data Analyst",
     "location": "NY, United States",
@@ -2731,10 +2663,10 @@
     "pay_min": 80073,
     "pay_max": 128117,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Carlyle",
@@ -2751,23 +2683,6 @@
     "repost_count": 0,
     "orig_first_seen": null,
     "first_seen": "2026-09-17",
-    "is_new": false
-  },
-  {
-    "firm": "Carlyle",
-    "id": "wd-carlyle-Carlyle-/job/New-York-NY/Associate--Liquid-Credit-Research_R-00302",
-    "title": "Associate, Liquid Credit Research",
-    "location": "New York, NY",
-    "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Associate--Liquid-Credit-Research_R-00302",
-    "source": "workday",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": 150000,
-    "pay_max": 150000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-19",
     "is_new": false
   },
   {
@@ -3327,23 +3242,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-09",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Est\u00e9e Lauder",
-    "id": "eightfold-careers.elcompanies.com-1168261373880",
-    "title": "Associate, Category Marketing, Estee Lauder & AERIN NA",
-    "location": "New York, NY, US",
-    "url": "https://careers.elcompanies.com/careers/job/1168261373880",
-    "source": "eightfold",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-30",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -4897,23 +4795,6 @@
   },
   {
     "firm": "ING",
-    "id": "ing-41623233984",
-    "title": "Associate, Financial Reporting",
-    "location": "New York, United States",
-    "url": "https://careers.ing.com/en/job/new-york/associate-financial-reporting/3121/41623233984",
-    "source": "ing",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 110000,
-    "pay_max": 140000,
-    "pay_period": "year",
-    "first_seen": "2026-09-17",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "ING",
     "id": "ing-45898390720",
     "title": "Associate, Information Security Engineer",
     "location": "New York, United States",
@@ -5305,23 +5186,6 @@
   },
   {
     "firm": "JPMorgan Chase",
-    "id": "oracle-jpmc.fa.oraclecloud.com-210804847",
-    "title": "Business Transformation-Payments-Associate",
-    "location": "New York, NY, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804847",
-    "source": "oracle",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "JPMorgan Chase",
     "id": "oracle-jpmc.fa.oraclecloud.com-210797666",
     "title": "Center for Carbon Transition, Analyst",
     "location": "New York, NY, United States",
@@ -5543,23 +5407,6 @@
   },
   {
     "firm": "JPMorgan Chase",
-    "id": "oracle-jpmc.fa.oraclecloud.com-210805339",
-    "title": "Global Technology Strategy, Associate",
-    "location": "New York, NY, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805339",
-    "source": "oracle",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-31",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "JPMorgan Chase",
     "id": "oracle-jpmc.fa.oraclecloud.com-210808013",
     "title": "Hedge Fund Services Onboarding - Associate",
     "location": "Jersey City, NJ, United States",
@@ -5642,23 +5489,6 @@
     "is_new": false,
     "repost_count": 1,
     "orig_first_seen": "2026-09-26"
-  },
-  {
-    "firm": "JPMorgan Chase",
-    "id": "oracle-jpmc.fa.oraclecloud.com-210790412",
-    "title": "J.P. Morgan Wealth Management - Branch Operations Support Associate",
-    "location": "New York, NY, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790412",
-    "source": "oracle",
-    "posted_date": "2026-11-10",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-09-19",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
   },
   {
     "firm": "JPMorgan Chase",
@@ -5775,23 +5605,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-03",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "JPMorgan Chase",
-    "id": "oracle-jpmc.fa.oraclecloud.com-210799397",
-    "title": "Payments Liquidity & Account Solutions - Planning & Analysis \u2013 Associate",
-    "location": "New York, NY, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799397",
-    "source": "oracle",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-31",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -6409,6 +6222,23 @@
     "orig_first_seen": "2026-10-24"
   },
   {
+    "firm": "MUFG",
+    "id": "wd-mufgub-MUFG-Careers-/job/New-York-NY/LatAm-Planning---Portfolio-Management-Administrator---Associate---Global-Corporate---Investment-Bank_10079771-WD",
+    "title": "LatAm Planning & Portfolio Management Administrator / Associate - Global Corporate & Investment Bank",
+    "location": "New York, NY",
+    "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/LatAm-Planning---Portfolio-Management-Administrator---Associate---Global-Corporate---Investment-Bank_10079771-WD",
+    "source": "workday",
+    "posted_date": "2026-11-29",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-10-22",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Macquarie Group",
     "id": "pageup-recruitment.macquarie.com-20561",
     "title": "Analyst, Equity and Capital Solutions",
@@ -6675,10 +6505,10 @@
     "pay_min": 85000,
     "pay_max": 95000,
     "pay_period": "year",
-    "first_seen": "2026-11-13",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-13",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6692,10 +6522,10 @@
     "pay_min": 120000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-11-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-19",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6709,10 +6539,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "first_seen": "2026-10-01",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-01",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6726,27 +6556,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
+    "repost_count": 0,
+    "orig_first_seen": null,
     "first_seen": "2026-11-24",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Mizuho",
-    "id": "wd-mizuho-mizuhoamericas-/job/New-York-NY-1271-AOA6th-Ave/Investment---Corporate-Banking---Project-Finance--Power---Infrastructure---Associate_R7519",
-    "title": "Investment & Corporate Banking - Project Finance, Power & Infrastructure \u2013 Associate",
-    "location": "New York, NY (1271 AOA/6th Ave)",
-    "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/Investment---Corporate-Banking---Project-Finance--Power---Infrastructure---Associate_R7519",
-    "source": "workday",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": 175000,
-    "pay_max": 225000,
-    "pay_period": "year",
-    "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6760,10 +6573,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "first_seen": "2026-11-09",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-09",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6777,10 +6590,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "first_seen": "2026-11-09",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-09",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6794,10 +6607,10 @@
     "pay_min": 92000,
     "pay_max": 100000,
     "pay_period": "year",
-    "first_seen": "2026-10-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-02",
+    "is_new": false
   },
   {
     "firm": "Moelis & Company",
@@ -6811,10 +6624,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6828,10 +6641,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6845,10 +6658,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6862,10 +6675,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6879,10 +6692,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Morgan Stanley",
@@ -7497,40 +7310,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000189319EXTERNALENCA",
-    "title": "Client Success Team - Relationship Management Associate",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Client-Success-Team---Relationship-Management-Associate_R-0000189319-1",
-    "source": "phenom",
-    "posted_date": "2026-10-30",
-    "metro": "NY + Jersey City",
-    "pay_min": 90000,
-    "pay_max": 135000,
-    "pay_period": "year",
-    "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000191184EXTERNALENCA",
-    "title": "Manager, Security Governance and Business Operations Consultant (Global Security)",
-    "location": "Jersey City, New Jersey, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/Jersey-City-New-Jersey-United-States-of-America/Manager--Security-Governance-and-Business-Operations-Consultant--Global-Security-_R-0000191184-1",
-    "source": "phenom",
-    "posted_date": "2026-11-18",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-19",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Ramp",
     "id": "ashby-ramp-b5bd9c30-4bc3-435e-aec1-43405474d317",
     "title": "Associate, GTM Finance",
@@ -7991,23 +7770,6 @@
   },
   {
     "firm": "Scotiabank",
-    "id": "sf-jobs.scotiabank.com-608061817",
-    "title": "Associate, Large Loan Origination - Commercial Real Estate Finance",
-    "location": "New York City, NY, US, 10281",
-    "url": "https://jobs.scotiabank.com/job/New-York-City-Associate%2C-Large-Loan-Origination-Commercial-Real-Estate-Finance-NY-10281/608061817/",
-    "source": "successfactors",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Scotiabank",
     "id": "sf-jobs.scotiabank.com-607689317",
     "title": "Associate, Multinationals Coverage",
     "location": "New York City, NY, US, 10281",
@@ -8443,10 +8205,10 @@
     "pay_min": 66500,
     "pay_max": 72500,
     "pay_period": "year",
-    "first_seen": "2026-11-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-10",
+    "is_new": false
   },
   {
     "firm": "Tapestry",
@@ -8460,10 +8222,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-04",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-04",
+    "is_new": false
   },
   {
     "firm": "Tapestry",
@@ -8477,10 +8239,10 @@
     "pay_min": 26,
     "pay_max": 26,
     "pay_period": "hour",
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Tapestry",
@@ -8494,7 +8256,24 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
+    "repost_count": 0,
+    "orig_first_seen": null,
     "first_seen": "2026-11-03",
+    "is_new": false
+  },
+  {
+    "firm": "The RealReal",
+    "id": "phenom-careers.therealreal.com-THYTRLUSR13637EXTERNALENUS",
+    "title": "Business Development Representative - East",
+    "location": "Syracuse, New York, United States of America",
+    "url": "https://therealreal.wd1.myworkdayjobs.com/Careers/job/Remote---New-York/Business-Development-Representative---East_R13637",
+    "source": "phenom",
+    "posted_date": "2026-11-16",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-17",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -9397,6 +9176,57 @@
     "pay_period": null,
     "first_seen": "2026-10-22",
     "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Robert Half",
+    "id": "roberthalf-00412-9504433123-usen",
+    "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
+    "location": "San Francisco, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
+    "source": "roberthalf",
+    "posted_date": "2026-11-30",
+    "metro": "SF / Bay Area",
+    "pay_min": 115000,
+    "pay_max": 130000,
+    "pay_period": "year",
+    "first_seen": "2026-11-30",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Robert Half",
+    "id": "roberthalf-00412-9504433124-usen",
+    "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
+    "location": "San Mateo, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
+    "source": "roberthalf",
+    "posted_date": "2026-11-30",
+    "metro": "SF / Bay Area",
+    "pay_min": 115000,
+    "pay_max": 130000,
+    "pay_period": "year",
+    "first_seen": "2026-11-30",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Robert Half",
+    "id": "roberthalf-00412-9504433125-usen",
+    "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
+    "location": "San Jose, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-jose-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433125-usen",
+    "source": "roberthalf",
+    "posted_date": "2026-11-30",
+    "metro": "SF / Bay Area",
+    "pay_min": 115000,
+    "pay_max": 130000,
+    "pay_period": "year",
+    "first_seen": "2026-11-30",
+    "is_new": true,
     "repost_count": 0,
     "orig_first_seen": null
   },
