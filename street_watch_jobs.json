@@ -1167,10 +1167,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-03",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-03",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1184,10 +1184,10 @@
     "pay_min": 175000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-10-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-24",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1201,10 +1201,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-24",
+    "is_new": false
   },
   {
     "firm": "Aston Carter",
@@ -1582,23 +1582,6 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00490-9504371848-usen",
-    "title": "Financial Analyst \u00b7 Contract",
-    "location": "Pasadena, CA",
-    "url": "https://www.roberthalf.com/us/en/job/pasadena-ca/financial-analyst/00490-9504371848-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-18",
-    "metro": "Los Angeles",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-24",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Robert Half",
     "id": "roberthalf-00350-0013550472-usen",
     "title": "Financial Analyst \u00b7 Contract",
     "location": "Irvine, CA",
@@ -1610,6 +1593,23 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-30",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Robert Half",
+    "id": "roberthalf-00490-9504371848-usen",
+    "title": "Financial Analyst \u00b7 Contract",
+    "location": "Pasadena, CA",
+    "url": "https://www.roberthalf.com/us/en/job/pasadena-ca/financial-analyst/00490-9504371848-usen",
+    "source": "roberthalf",
+    "posted_date": "2026-11-18",
+    "metro": "Los Angeles",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-10-24",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -1745,10 +1745,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-02",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1762,10 +1762,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-02",
-    "is_new": true,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-02",
+    "is_new": true
   },
   {
     "firm": "Apollo Global Management",
@@ -1779,10 +1779,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "first_seen": "2026-09-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-16",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1796,10 +1796,10 @@
     "pay_min": 120000,
     "pay_max": 160000,
     "pay_period": "year",
-    "first_seen": "2026-11-25",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-25",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1813,10 +1813,10 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "first_seen": "2026-09-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-15",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -2000,10 +2000,10 @@
     "pay_min": 100000,
     "pay_max": 140000,
     "pay_period": "year",
-    "first_seen": "2026-11-21",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-21",
+    "is_new": false
   },
   {
     "firm": "BlackRock",
@@ -2687,6 +2687,23 @@
   },
   {
     "firm": "Citi",
+    "id": "citi-104068996880",
+    "title": "Credit Risk Analyst - Getzville",
+    "location": "Getzville, New York, United States",
+    "url": "https://jobs.citi.com/job/getzville/credit-risk-analyst-getzville/287/104068996880",
+    "source": "citi",
+    "posted_date": null,
+    "metro": "NY + Jersey City",
+    "pay_min": 61120,
+    "pay_max": 85280,
+    "pay_period": "year",
+    "first_seen": "2026-12-02",
+    "is_new": true,
+    "repost_count": 1,
+    "orig_first_seen": "2026-10-13"
+  },
+  {
+    "firm": "Citi",
     "id": "citi-103535962976",
     "title": "Data Governance Analyst, Wholesale Loans",
     "location": "Getzville, New York, United States",
@@ -3088,10 +3105,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-02",
-    "is_new": true,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-02",
+    "is_new": true
   },
   {
     "firm": "Est\u00e9e Lauder",
@@ -3225,23 +3242,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-24",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Franklin Templeton",
-    "id": "phenom-careers.franklintempleton.com-FTGFTMUS870531EXTERNALENUS",
-    "title": "Estate Settlement Associate",
-    "location": "New York, New York, United States of America",
-    "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/New-York-New-York-United-States-of-America/Estate-Settlement-Associate_870531",
-    "source": "phenom",
-    "posted_date": "2026-11-25",
-    "metro": "NY + Jersey City",
-    "pay_min": 85000,
-    "pay_max": 95000,
-    "pay_period": "year",
-    "first_seen": "2026-11-25",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -4675,23 +4675,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "ING",
-    "id": "ing-47210641664",
-    "title": "Contractor, Technology Project Manager & Business Analyst",
-    "location": "New York, United States",
-    "url": "https://careers.ing.com/en/job/new-york/contractor-technology-project-manager-and-business-analyst/3121/47210641664",
-    "source": "ing",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 67,
-    "pay_max": 104,
-    "pay_period": "hour",
-    "first_seen": "2026-11-25",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Invesco",
     "id": "wd-invesco-IVZ-/job/New-York-New-York/Client-Service-Associate_R-15959",
     "title": "Client Service Associate",
@@ -6053,6 +6036,23 @@
   },
   {
     "firm": "KeyBank",
+    "id": "wd-keybank-External_Career_Site-/job/New-York-NY/Associate-Equity-Research---Oil---Gas_R-43586",
+    "title": "Associate Equity Research - Oil & Gas",
+    "location": "New York, NY",
+    "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/New-York-NY/Associate-Equity-Research---Oil---Gas_R-43586",
+    "source": "workday",
+    "posted_date": "2026-12-01",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-02",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "KeyBank",
     "id": "wd-keybank-External_Career_Site-/job/Oswego-NY/Financial-Wellness-Associate_R-43516",
     "title": "Financial Wellness Associate",
     "location": "Oswego, NY",
@@ -6709,10 +6709,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-15",
+    "is_new": false
   },
   {
     "firm": "Moelis & Company",
@@ -6726,10 +6726,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-16",
+    "is_new": false
   },
   {
     "firm": "Moelis & Company",
@@ -6743,10 +6743,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-15",
+    "is_new": false
   },
   {
     "firm": "Moelis & Company",
@@ -6760,10 +6760,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-15",
+    "is_new": false
   },
   {
     "firm": "Moelis & Company",
@@ -6777,10 +6777,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "first_seen": "2026-09-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-15",
+    "is_new": false
   },
   {
     "firm": "Morgan Stanley",
@@ -7100,10 +7100,10 @@
     "pay_min": 80000,
     "pay_max": 100000,
     "pay_period": "year",
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7117,10 +7117,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-10-22",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-22",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7134,10 +7134,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "first_seen": "2026-10-26",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-26",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7151,10 +7151,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7185,10 +7185,10 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "first_seen": "2026-10-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-02",
+    "is_new": false
   },
   {
     "firm": "PVH",
@@ -9021,10 +9021,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-10-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-10",
+    "is_new": false
   },
   {
     "firm": "Plaid",
@@ -9069,9 +9069,9 @@
     "source": "phenom",
     "posted_date": "2026-11-23",
     "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 45000,
+    "pay_max": 90000,
+    "pay_period": "year",
     "first_seen": "2026-11-24",
     "is_new": false,
     "repost_count": 0,
@@ -9110,40 +9110,6 @@
     "is_new": false,
     "repost_count": 1,
     "orig_first_seen": "2026-11-10"
-  },
-  {
-    "firm": "Robert Half",
-    "id": "roberthalf-00412-9504426915-usen",
-    "title": "Business Operations Analyst (Fund Ops) \u00b7 Direct hire",
-    "location": "Menlo Park, CA",
-    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/business-operations-analyst-fund-ops/00412-9504426915-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-12",
-    "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-13",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Robert Half",
-    "id": "roberthalf-00430-9504426683-usen",
-    "title": "FP&A Analyst \u00b7 Contract",
-    "location": "San Mateo, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/fpa-analyst/00430-9504426683-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-12",
-    "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-12",
-    "is_new": false,
-    "repost_count": 1,
-    "orig_first_seen": "2026-10-21"
   },
   {
     "firm": "Robert Half",
@@ -9198,10 +9164,10 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00412-9504433123-usen",
+    "id": "roberthalf-00412-9504433124-usen",
     "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
-    "location": "San Francisco, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
+    "location": "San Mateo, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
     "source": "roberthalf",
     "posted_date": "2026-11-30",
     "metro": "SF / Bay Area",
@@ -9215,10 +9181,10 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00412-9504433124-usen",
+    "id": "roberthalf-00412-9504433123-usen",
     "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
-    "location": "San Mateo, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
+    "location": "San Francisco, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
     "source": "roberthalf",
     "posted_date": "2026-11-30",
     "metro": "SF / Bay Area",
