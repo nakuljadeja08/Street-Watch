@@ -30,10 +30,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-22",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-22",
+    "is_new": false
   },
   {
     "firm": "Equifax",
@@ -48,10 +48,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-22",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-22",
+    "is_new": false
   },
   {
     "firm": "FanDuel",
@@ -138,10 +138,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "first_seen": "2026-11-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-02",
+    "is_new": false
   },
   {
     "firm": "Meta",
@@ -157,24 +157,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-25",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Northern Trust",
-    "id": "wd-ntrs-northerntrust-/job/Chicago-IL/Cloud-Data-Platform-Engineer_R158514-1",
-    "title": "Cloud Data Platform Engineer",
-    "location": "Chicago, IL",
-    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Cloud-Data-Platform-Engineer_R158514-1",
-    "source": "workday",
-    "posted_date": "2026-11-02",
-    "metro": "Chicago",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-09-27",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -342,42 +324,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Ares Management",
-    "id": "wd-aresmgmt-External-/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
-    "title": "Associate, Data Platform Engineering",
-    "location": "New York, NY",
-    "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Ares Management",
-    "id": "wd-aresmgmt-External-/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
-    "title": "Associate, Data Platform Engineering",
-    "location": "New York, NY",
-    "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "BlackRock",
     "id": "blackrock-99822170672",
     "title": "Associate Data Engineer, Data Management \u2013 Data Office",
@@ -394,24 +340,6 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "Carlyle",
-    "id": "wd-carlyle-Carlyle-/job/New-York-NY/Data-Engineer_R-00280",
-    "title": "Data Engineer",
-    "location": "New York, NY",
-    "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Data-Engineer_R-00280",
-    "source": "workday",
-    "posted_date": "2026-11-01",
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-27",
-    "is_new": false
   },
   {
     "firm": "Cloaked",
@@ -664,24 +592,6 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "Mizuho",
-    "id": "wd-mizuho-mizuhoamericas-/job/MetroPark/Cloud-Data-Engineer_R7127",
-    "title": "Cloud Data Engineer",
-    "location": "MetroPark",
-    "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/MetroPark/Cloud-Data-Engineer_R7127",
-    "source": "workday",
-    "posted_date": "2026-11-01",
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-27",
-    "is_new": false
   },
   {
     "firm": "MotherDuck",
@@ -1326,10 +1236,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-05",
+    "is_new": false
   },
   {
     "firm": "Coinbase",
@@ -1692,24 +1602,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Cadence",
-    "id": "wd-cadence-External_Careers-/job/SAN-JOSE/Data-Warehouse-Engineer_R51065",
-    "title": "Data Warehouse Engineer",
-    "location": "SAN JOSE",
-    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Data-Warehouse-Engineer_R51065",
-    "source": "workday",
-    "posted_date": "2026-11-02",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Chai Discovery",
     "id": "ashby-chaidiscovery-ad8dd3de-8139-4385-8c5a-566a359e9be0",
     "title": "Software Engineer, AI Platform",
@@ -1867,24 +1759,6 @@
     "pay_max": 450000,
     "pay_period": "year",
     "first_seen": "2026-11-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "KLA",
-    "id": "wd-kla-Search-/job/Milpitas-CA/Agentic-AI-Software-Engineer---Equipment-Data-Analytics_2641710",
-    "title": "Agentic AI Software Engineer - Equipment Data Analytics",
-    "location": "Milpitas, CA",
-    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Agentic-AI-Software-Engineer---Equipment-Data-Analytics_2641710",
-    "source": "workday",
-    "posted_date": "2026-11-03",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-17",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -2673,13 +2547,13 @@
     "posted_date": "2026-12-01",
     "metro": "Texas",
     "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
+    "pay_min": 105400,
+    "pay_max": 124000,
+    "pay_period": "year",
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Visa",
