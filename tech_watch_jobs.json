@@ -84,10 +84,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "first_seen": "2026-11-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-02",
+    "is_new": false
   },
   {
     "firm": "Meta",
@@ -114,16 +114,16 @@
     "location": "Chicago, IL",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Cloud-Data-Platform-Engineer_R158514-1",
     "source": "workday",
-    "posted_date": "2026-11-04",
+    "posted_date": "2026-11-05",
     "metro": "Chicago",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Robert Half",
@@ -252,6 +252,42 @@
     "orig_first_seen": null
   },
   {
+    "firm": "Ares Management",
+    "id": "wd-aresmgmt-External-/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
+    "title": "Associate, Data Platform Engineering",
+    "location": "New York, NY",
+    "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
+    "source": "workday",
+    "posted_date": null,
+    "metro": "NYC Area",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Ares Management",
+    "id": "wd-aresmgmt-External-/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
+    "title": "Associate, Data Platform Engineering",
+    "location": "New York, NY",
+    "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
+    "source": "workday",
+    "posted_date": null,
+    "metro": "NYC Area",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "BlackRock",
     "id": "blackrock-99822170672",
     "title": "Associate Data Engineer, Data Management \u2013 Data Office",
@@ -282,10 +318,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "Cloaked",
@@ -570,10 +606,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "MotherDuck",
@@ -714,10 +750,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-24",
+    "is_new": false
   },
   {
     "firm": "Cohere",
@@ -810,24 +846,6 @@
     "is_new": false
   },
   {
-    "firm": "HPE",
-    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
-    "title": "Business Systems & Data Engineer",
-    "location": "Chippewa Falls, Wisconsin, United States of America",
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
-    "source": "phenom",
-    "posted_date": "2026-11-17",
-    "metro": "Other US",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-18",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "JPMorgan Chase",
     "id": "oracle-jpmc.fa.oraclecloud.com-210797597",
     "title": "Software Engineer II - Java/Kafka/Cloud",
@@ -876,10 +894,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "Nous Research",
@@ -1098,24 +1116,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Truist Securities",
-    "id": "phenom-careers.truist.com-TBJTBFUSR0120705EXTERNALENUS",
-    "title": "Data Transmission Infrastructure Engineer",
-    "location": "Raleigh, North Carolina, USA",
-    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC/Data-Transmission-Infrastructure-Engineer_R0120705",
-    "source": "phenom",
-    "posted_date": "2026-12-04",
-    "metro": "Other US",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-13",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Affirm",
     "id": "gh-affirm-8201469003",
     "title": "Software Engineer I, Backend (Streaming Infra)",
@@ -1146,10 +1146,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-05",
+    "is_new": false
   },
   {
     "firm": "Coinbase",
