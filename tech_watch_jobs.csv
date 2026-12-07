@@ -4,7 +4,6 @@ Boston,Agency,Motion Recruitment,"Data Engineer - Boston, MA · Direct hire","Bo
 Boston,Agency,Motion Recruitment,"Quantitative Analytics Engineer - Python/SQL/Finance - Boston, MA · Direct hire","Boston, MA",motion,,2026-10-28,False,https://motionrecruitment.com/tech-jobs/boston/direct-hire/quantitative-analytics-engineer-python-sql-finance-boston-ma/893559
 Boston,Finance,State Street,Technology Financial Operations Data Analytics & BI Engineer,"Quincy, Massachusetts",workday,2026-11-02,2026-10-22,False,https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Technology-Financial-Operations-Data-Analytics---BI-Engineer_R-796407
 Charlotte,Finance,Capital Group,AI Platform Engineer,Charlotte,workday,2026-11-05,2026-11-02,False,https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/Charlotte/Platform-Engineer-IV_JR6886
-Charlotte,Finance,Truist Securities,Data Engineer,"Charlotte, North Carolina, USA",phenom,2026-11-19,2026-11-19,False,https://truist.wd1.myworkdayjobs.com/Careers/job/Charlotte-NC/Data-Engineer_R0122029
 Chicago,Tech,Meta,Data Engineer,"Chicago, IL",meta,,2026-11-25,False,https://www.metacareers.com/profile/job_details/1926983275422529
 Chicago,Finance,Northern Trust,Cloud Data Platform Engineer,"Chicago, IL",workday,2026-11-05,2026-09-27,False,https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Cloud-Data-Platform-Engineer_R158514-1
 Chicago,Agency,Robert Half,Data Engineer · Direct hire,"Chicago, IL",roberthalf,2026-11-09,2026-10-05,False,https://www.roberthalf.com/us/en/job/chicago-il/data-engineer/01300-0013433936-usen
@@ -17,7 +16,7 @@ NYC Area,Tech,Anthropic,Accounting Analytics & BI Engineer,"San Francisco, CA | 
 NYC Area,Finance,Ares Management,"Associate, Data Platform Engineering","New York, NY",workday,,2026-11-16,False,https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8755
 NYC Area,Finance,Ares Management,"Associate, Data Platform Engineering","New York, NY",workday,,2026-11-16,False,https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756
 NYC Area,Finance,BlackRock,"Associate Data Engineer, Data Management – Data Office","New York, NY",blackrock,2026-12-02,2026-09-27,False,https://careers.blackrock.com/job/new-york/associate-data-engineer-data-management-data-office/45831/99822170672
-NYC Area,Finance,Carlyle,Data Engineer,"New York, NY",workday,2026-11-05,2026-09-27,False,https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Data-Engineer_R-00280
+NYC Area,Finance,Carlyle,Data Engineer,"New York, NY",workday,2026-11-06,2026-09-27,False,https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Data-Engineer_R-00280
 NYC Area,Startup,Cloaked,"Analytics Engineer, Semantic Layer","New York, NY",ashby,2026-10-16,2026-11-02,False,https://jobs.ashbyhq.com/cloaked/f749ab20-4fa2-45e8-8ef6-aba01f0a645e
 NYC Area,Tech,DoorDash,"Software Engineer, Data Platform","San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY",greenhouse,2026-10-13,2026-10-22,False,https://job-boards.greenhouse.io/doordashusa/jobs/8191886
 NYC Area,Tech,DoorDash,"Software Engineer, Spark Platform","San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY",greenhouse,2026-10-13,2026-10-22,False,https://job-boards.greenhouse.io/doordashusa/jobs/8192190
@@ -36,7 +35,6 @@ NYC Area,Startup,Minerva,"Data Platform Engineer, Observability",New York City,a
 NYC Area,Finance,Mizuho,Cloud Data Engineer,MetroPark,workday,2026-11-05,2026-09-27,False,https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/MetroPark/Cloud-Data-Engineer_R7127
 NYC Area,Startup,MotherDuck,Software Engineer - Database,New York City,ashby,2026-10-30,2026-11-02,False,https://jobs.ashbyhq.com/MotherDuck/111fd8f5-a8ad-4aa4-937f-79da7c2184db
 NYC Area,Tech,Palantir,Backend Software Engineer - Data Connectors,"New York, NY",lever,2026-11-04,2026-11-06,False,https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0
-NYC Area,Tech,Palantir,Data Engineer - Talent Acquisition Operations,"New York, NY",lever,2026-10-07,2026-10-08,False,https://jobs.lever.co/palantir/1b690123-1766-4e75-a0ef-0f58afa864b4
 NYC Area,Finance,Point72,"Machine Learning Infrastructure Engineer,  Technology","New York, NY",greenhouse,2026-11-17,2026-11-17,False,https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002
 NYC Area,Startup,Reflection AI,Member of Technical Staff - Pre-Training Evals Infra,"New York, NY",ashby,2026-10-13,2026-11-02,False,https://jobs.ashbyhq.com/reflectionai/5c9835ae-4424-41ab-8585-16aefcce5a7a
 NYC Area,Fintech,Stripe,Analytics Engineer,New York or San Francisco,greenhouse,2026-11-30,2026-12-01,False,https://stripe.com/jobs/search?gh_jid=8430938
@@ -47,7 +45,6 @@ Other US,Tech,Comcast,Data Engineer 2 - Data Analytics & Business Intelligence,"
 Other US,Fintech,FIS,Data Engineer,US GA ATL 201 STE 900,workday,2026-11-09,2026-11-06,False,https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-GA-ATL-201-STE-900/Data-Engineer_JR0310705
 Other US,Fintech,FIS,Data Engineer II,US FL JAX 347,workday,2026-11-25,2026-11-24,False,https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Data-Engineer-II_JR0310115
 Other US,Finance,Fidelity,Data Engineer,"Westlake, TX",workday,2026-11-30,2026-11-30,False,https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Westlake-TX/Data-Engineer_2138541-1
-Other US,Tech,HPE,Business Systems & Data Engineer,"Chippewa Falls, Wisconsin, United States of America",phenom,2026-11-17,2026-11-18,False,https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2
 Other US,Finance,JPMorgan Chase,Software Engineer II - Java/Kafka/Cloud,"Tampa, FL, United States",oracle,2026-11-17,2026-12-03,False,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797597
 Other US,Tech,Meta,"Research Engineer, Synthetic Data Generation","Burlingame, CA",meta,,2026-11-02,False,https://www.metacareers.com/profile/job_details/2207519130043101
 Other US,Finance,Nasdaq,Data Software Engineer,USA - Philadelphia - Pennsylvania,workday,2026-11-05,2026-09-27,False,https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Philadelphia---Pennsylvania/Data-Software-Engineer_R0026752
@@ -63,7 +60,7 @@ Other US,Tech,SpaceX,Software Engineer (AI Data Engineering),"Hawthorne, CA",gre
 Other US,Tech,SpaceX,"Software Engineer, Full Stack (Data & Video Analysis)","Hawthorne, CA",greenhouse,2026-11-03,2026-11-03,False,https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002
 Other US,Finance,Susquehanna International Group,Data Engineer | Compliance Technology | Experienced Hire,"Bala Cynwyd (Greater Philadelphia), Pennsylvania",jibe,2026-11-24,2026-11-24,False,https://careers.sig.com/jobs/12047
 Other US,Agency,TEKsystems,Database Engineer · Direct hire,"Minneapolis, Minnesota, USA",phenom,2026-11-16,2026-11-16,False,https://careers.teksystems.com/us/en/job/TESYUSJP006425184ENUS
-Other US,Finance,Vanguard,Data Engineer,"Malvern, PA",workday,2026-12-02,2026-10-24,False,https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Data-Engineer_183239-1
+Other US,Finance,Truist Securities,Data Transmission Infrastructure Engineer,"Raleigh, North Carolina, USA",phenom,2026-12-04,2026-10-13,False,https://truist.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC/Data-Transmission-Infrastructure-Engineer_R0120705
 Remote (US),Fintech,Affirm,"Software Engineer I, Backend (Streaming Infra)",Remote US,greenhouse,2026-11-20,2026-11-21,False,https://job-boards.greenhouse.io/affirm/jobs/8201469003
 Remote (US),Finance,Allstate,"Managing Engineer, Data Engineering",US - Remote,workday,2026-11-05,2026-10-05,False,https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Data-Engineering_R35362-1
 Remote (US),Fintech,Coinbase,Software Engineer - Crypto Data Foundations,Remote - USA,greenhouse,2026-10-20,2026-10-22,False,https://www.coinbase.com/careers/positions/8304038?gh_jid=8304038
@@ -99,7 +96,7 @@ SF Bay Area,Tech,Harvey,"Research Engineer, Infrastructure",San Francisco,ashby,
 SF Bay Area,Tech,KLA,Agentic AI Software Engineer - Equipment Data Analytics,"Milpitas, CA",workday,2026-11-05,2026-11-17,False,https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Agentic-AI-Software-Engineer---Equipment-Data-Analytics_2641710
 SF Bay Area,Startup,Luma AI,Research Scientist / Engineer – Training Infrastructure,"Redwood City, CA",ashby,2026-10-08,2026-11-02,False,https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d
 SF Bay Area,Startup,Mercor,AI Infrastructure Engineer,San Francisco,ashby,2026-10-27,2026-11-02,False,https://jobs.ashbyhq.com/mercor/799ecfcc-4258-4075-8b11-12fc64fb2868
-SF Bay Area,Startup,Mercor,"Member of Technical Staff, Enterprise Evals Platform",San Francisco,ashby,2026-12-05,2026-12-06,True,https://jobs.ashbyhq.com/mercor/35e1923b-3c1c-4bb4-94d6-ef3a529ef871
+SF Bay Area,Startup,Mercor,"Member of Technical Staff, Enterprise Evals Platform",San Francisco,ashby,2026-12-05,2026-12-06,False,https://jobs.ashbyhq.com/mercor/35e1923b-3c1c-4bb4-94d6-ef3a529ef871
 SF Bay Area,Startup,Mercor,"Software Engineer, Frontier Data Products",San Francisco,ashby,2026-11-14,2026-11-02,False,https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728
 SF Bay Area,Tech,Meta,Data Engineer,"Menlo Park, CA",meta,,2026-12-04,False,https://www.metacareers.com/profile/job_details/1685587459881453
 SF Bay Area,Tech,Meta,"Data Engineer, Analytics","Menlo Park, CA",meta,,2026-12-03,False,https://www.metacareers.com/profile/job_details/1483189480405544
