@@ -742,10 +742,10 @@
     "pay_min": 135000,
     "pay_max": 225000,
     "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-20",
+    "is_new": false
   },
   {
     "firm": "Robert Half",
@@ -1201,10 +1201,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-04",
+    "is_new": false
   },
   {
     "firm": "Capital Group",
@@ -1456,10 +1456,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-24",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1473,10 +1473,10 @@
     "pay_min": 87000,
     "pay_max": 93000,
     "pay_period": "year",
-    "first_seen": "2026-11-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-27",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1490,10 +1490,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-26",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-26",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1507,27 +1507,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
+    "repost_count": 0,
+    "orig_first_seen": null,
     "first_seen": "2026-12-03",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000193944EXTERNALENCA",
-    "title": "Client Associate",
-    "location": "Irvine, California, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/400-SPECTRUM-CENTER-DRIVEIRVINE/Client-Associate_R-0000193944-1",
-    "source": "phenom",
-    "posted_date": "2026-12-01",
-    "metro": "Los Angeles",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
+    "is_new": false
   },
   {
     "firm": "Robert Half",
@@ -1694,10 +1677,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-04",
+    "is_new": false
   },
   {
     "firm": "AllianceBernstein",
@@ -2085,10 +2068,10 @@
     "pay_min": 100000,
     "pay_max": 140000,
     "pay_period": "year",
-    "first_seen": "2026-11-21",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-21",
+    "is_new": false
   },
   {
     "firm": "BlackRock",
@@ -2578,10 +2561,10 @@
     "pay_min": 150000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-09-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-17",
+    "is_new": false
   },
   {
     "firm": "Carlyle",
@@ -2595,10 +2578,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-17",
+    "is_new": false
   },
   {
     "firm": "Christie's",
@@ -2919,23 +2902,6 @@
     "pay_max": 85280,
     "pay_period": "year",
     "first_seen": "2026-09-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Citi",
-    "id": "citi-103529638656",
-    "title": "In-Business Risk and Trading Development Analyst",
-    "location": "New York, New York, United States",
-    "url": "https://jobs.citi.com/job/new-york/in-business-risk-and-trading-development-analyst/287/103529638656",
-    "source": "citi",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 110000,
-    "pay_max": 125000,
-    "pay_period": "year",
-    "first_seen": "2026-11-19",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -3344,23 +3310,6 @@
     "pay_max": 72000,
     "pay_period": "year",
     "first_seen": "2026-11-05",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Franklin Templeton",
-    "id": "phenom-careers.franklintempleton.com-FTGFTMUS870008EXTERNALENUS",
-    "title": "Business Development Associate (RFP / RFI)",
-    "location": "New York, New York, United States of America",
-    "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/New-York-New-York-United-States-of-America/Business-Development-Associate_870008",
-    "source": "phenom",
-    "posted_date": "2026-11-12",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-24",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -3939,23 +3888,6 @@
     "pay_max": 200000,
     "pay_period": "year",
     "first_seen": "2026-10-20",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Goldman Sachs",
-    "id": "gs-185523_GS_MID_CAREER",
-    "title": "Capital Solutions Group | Equity Capital Markets Associate | TMT",
-    "location": "New York, NY, United States",
-    "url": "https://higher.gs.com/roles/185523",
-    "source": "goldman",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 200000,
-    "pay_max": 300000,
-    "pay_period": "year",
-    "first_seen": "2026-10-21",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -6188,23 +6120,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "LVMH",
-    "id": "lvmh-FRSH01085",
-    "title": "Associate Manager, Global Marketing Communications (Fresh)",
-    "location": "New York, New York, United States",
-    "url": "https://emea3.recruitmentplatform.com/apply-app/pages/application-form?jobId=PYZFK026203F3VBQB798N7VG6-1105004&langCode=en_US",
-    "source": "lvmh",
-    "posted_date": "2026-11-08",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-10",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Lazard",
     "id": "oracle-icbpjb.fa.ocs.oraclecloud.com-6564",
     "title": "Analyst - Financial Institutions Group",
@@ -6624,10 +6539,10 @@
     "pay_min": 120000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-11-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-19",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6641,10 +6556,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-05",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6658,10 +6573,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "first_seen": "2026-12-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-05",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6964,10 +6879,10 @@
     "pay_min": 87000,
     "pay_max": 93000,
     "pay_period": "year",
-    "first_seen": "2026-11-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-10",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6998,10 +6913,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-10-22",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-22",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7015,10 +6930,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "first_seen": "2026-10-26",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-26",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7066,10 +6981,10 @@
     "pay_min": 95000,
     "pay_max": 105000,
     "pay_period": "year",
-    "first_seen": "2026-12-03",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-03",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -7083,7 +6998,41 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
+    "repost_count": 0,
+    "orig_first_seen": null,
     "first_seen": "2026-10-02",
+    "is_new": false
+  },
+  {
+    "firm": "PVH",
+    "id": "phenom-careers.pvh.com-PCAPCAUSR66850EXTERNALENUS",
+    "title": "Assistant Manager, Amazon Merchandising - Calvin Klein",
+    "location": "New York, New York, United States of America",
+    "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/New-York-NY-Calvin-Klein-Office/Assistant-Manager--Amazon-Merchandising---Calvin-Klein_R66850",
+    "source": "phenom",
+    "posted_date": "2026-11-24",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-24",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "PVH",
+    "id": "phenom-careers.pvh.com-PCAPCAUSR65389EXTERNALENUS",
+    "title": "Assistant, Amazon Merchandising - Tommy Hilfiger",
+    "location": "New York, New York, United States of America",
+    "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/New-York-NY-Tommy-Hilfiger-Office/Assistant--Amazon-Merchandising---Tommy-Hilfiger_R65389-1",
+    "source": "phenom",
+    "posted_date": "2026-11-23",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-23",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -7175,23 +7124,6 @@
   },
   {
     "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000193148EXTERNALENCA",
-    "title": "Analyst, US Group Risk Management Rotational Program 2027",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/Analyst--US-Group-Risk-Management-Rotational-Program-2027_R-0000193148-1",
-    "source": "phenom",
-    "posted_date": "2026-12-01",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
     "id": "phenom-jobs.rbc.com-RBCAA0088R0000194349EXTERNALENCA",
     "title": "Analyst, US Municipal Finance, Healthcare M&A Investment Banking",
     "location": "New York, New York, United States of America",
@@ -7199,9 +7131,9 @@
     "source": "phenom",
     "posted_date": "2026-12-07",
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 95000,
+    "pay_max": 105000,
+    "pay_period": "year",
     "first_seen": "2026-12-07",
     "is_new": false,
     "repost_count": 0,
@@ -7267,9 +7199,9 @@
     "source": "phenom",
     "posted_date": "2026-12-02",
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 40000,
+    "pay_max": 60000,
+    "pay_period": "year",
     "first_seen": "2026-12-03",
     "is_new": false,
     "repost_count": 0,
@@ -7509,6 +7441,23 @@
     "pay_max": 135000,
     "pay_period": "year",
     "first_seen": "2026-12-07",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Santander",
+    "id": "santander-97091451632",
+    "title": "Investment Banking Associate",
+    "location": "New York, NY",
+    "url": "https://www.santandercareers.com/job/new-york/investment-banking-associate/1771/97091451632",
+    "source": "santander",
+    "posted_date": "2026-12-08",
+    "metro": "NY + Jersey City",
+    "pay_min": 175000,
+    "pay_max": 225000,
+    "pay_period": "year",
+    "first_seen": "2026-10-22",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -7797,10 +7746,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-01",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-01",
+    "is_new": false
   },
   {
     "firm": "Sixth Street",
@@ -7814,10 +7763,10 @@
     "pay_min": 150000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-12-01",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-01",
+    "is_new": false
   },
   {
     "firm": "Sixth Street",
@@ -7831,10 +7780,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "Sotheby's",
@@ -8200,7 +8149,7 @@
     "location": "New York, New York, USA (Corporate Headquarters)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Assistant--Site-Merchandising_JR21839",
     "source": "workday",
-    "posted_date": "2026-11-11",
+    "posted_date": "2026-11-10",
     "metro": "NY + Jersey City",
     "pay_min": 66500,
     "pay_max": 72500,
@@ -8217,12 +8166,29 @@
     "location": "New York, New York, USA (Corporate Headquarters)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Design-Apprentice-Digital-Product-Creation_JR22550",
     "source": "workday",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-16",
     "metro": "NY + Jersey City",
     "pay_min": 26,
     "pay_max": 26,
     "pay_period": "hour",
     "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "The RealReal",
+    "id": "phenom-careers.therealreal.com-THYTRLUSR13637EXTERNALENUS",
+    "title": "Business Development Representative - East",
+    "location": "Syracuse, New York, United States of America",
+    "url": "https://therealreal.wd1.myworkdayjobs.com/Careers/job/Remote---New-York/Business-Development-Representative---East_R13637",
+    "source": "phenom",
+    "posted_date": "2026-11-16",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-17",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8257,6 +8223,23 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-19",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Truist Securities",
+    "id": "phenom-careers.truist.com-TBJTBFUSR0122529EXTERNALENUS",
+    "title": "Wealth Analyst II, Truist Investment Services, New York, NY",
+    "location": "New York, New York, USA",
+    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Wealth-Analyst-II--Truist-Investment-Services--New-York--NY_R0122529",
+    "source": "phenom",
+    "posted_date": "2026-12-04",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-05",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8449,23 +8432,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "ANZ",
-    "id": "sf-careers.anz.com-1371030366",
-    "title": "Financial Crime Investigations Associate \u00b7 Temporary",
-    "location": "Auckland, NZ",
-    "url": "https://careers.anz.com/job/Auckland-Financial-Crime-Investigations-Associate/1371030366/",
-    "source": "successfactors",
-    "posted_date": null,
-    "metro": "New Zealand",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Robert Half",
     "id": "roberthalf-06900-0013540530-nzen",
     "title": "Business Analyst \u00b7 Contract",
@@ -8545,10 +8511,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-04",
+    "is_new": false
   },
   {
     "firm": "Gap Inc.",
@@ -8783,10 +8749,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-10-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-10",
+    "is_new": false
   },
   {
     "firm": "Plaid",
@@ -8818,23 +8784,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-18",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000193360EXTERNALENCA",
-    "title": "Registered Client Associate/Client Associate",
-    "location": "San Jose, California, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/San-Jose-California-United-States-of-America/Registered-Client-Associate-Client-Associate_R-0000193360",
-    "source": "phenom",
-    "posted_date": "2026-11-23",
-    "metro": "SF / Bay Area",
-    "pay_min": 45000,
-    "pay_max": 90000,
-    "pay_period": "year",
-    "first_seen": "2026-11-24",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -9011,10 +8960,10 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00412-9504433124-usen",
+    "id": "roberthalf-00412-9504433123-usen",
     "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
-    "location": "San Mateo, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
+    "location": "San Francisco, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
     "source": "roberthalf",
     "posted_date": "2026-11-30",
     "metro": "SF / Bay Area",
@@ -9028,10 +8977,10 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00412-9504433123-usen",
+    "id": "roberthalf-00412-9504433124-usen",
     "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
-    "location": "San Francisco, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
+    "location": "San Mateo, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
     "source": "roberthalf",
     "posted_date": "2026-11-30",
     "metro": "SF / Bay Area",
@@ -9294,6 +9243,23 @@
     "pay_max": 40,
     "pay_period": "hour",
     "first_seen": "2026-11-27",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Aston Carter",
+    "id": "phenom-careers.astoncarter.com-ASCAUSJP006449048ENUS",
+    "title": "Financial Analyst \u00b7 Contract",
+    "location": "San Diego, California, USA",
+    "url": "https://careers.astoncarter.com/us/en/job/ASCAUSJP006449048ENUS",
+    "source": "phenom",
+    "posted_date": "2026-11-30",
+    "metro": "San Diego",
+    "pay_min": 33,
+    "pay_max": 40,
+    "pay_period": "hour",
+    "first_seen": "2026-11-30",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
