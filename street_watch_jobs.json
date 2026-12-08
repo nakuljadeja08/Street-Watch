@@ -1462,21 +1462,38 @@
     "orig_first_seen": null
   },
   {
+    "firm": "Morgan Stanley",
+    "id": "wd-ms-External-/job/Pasadena-California-United-States-of-America/Wealth-Management-Associate_JR047450",
+    "title": "Wealth Management Associate",
+    "location": "Pasadena, California, United States of America",
+    "url": "https://ms.wd5.myworkdayjobs.com/External/job/Pasadena-California-United-States-of-America/Wealth-Management-Associate_JR047450",
+    "source": "workday",
+    "posted_date": "2026-12-07",
+    "metro": "Los Angeles",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-08",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "PIMCO",
     "id": "wd-pimco-pimco-careers-/job/Newport-Beach-CA-USA/Associate--Investment-Operations_R106757-1",
     "title": "Associate, Investment Operations",
     "location": "Newport Beach, CA USA",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Associate--Investment-Operations_R106757-1",
     "source": "workday",
-    "posted_date": "2026-12-03",
+    "posted_date": "2026-12-02",
     "metro": "Los Angeles",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PIMCO",
@@ -1485,15 +1502,15 @@
     "location": "Newport Beach, CA USA",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Position-Management-Data-Associate_R106414",
     "source": "workday",
-    "posted_date": "2026-11-28",
+    "posted_date": "2026-11-27",
     "metro": "Los Angeles",
     "pay_min": 87000,
     "pay_max": 93000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PIMCO",
@@ -1502,15 +1519,15 @@
     "location": "Newport Beach, CA USA",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quant-Research-Analyst_R107127",
     "source": "workday",
-    "posted_date": "2026-11-27",
+    "posted_date": "2026-11-26",
     "metro": "Los Angeles",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-26",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PIMCO",
@@ -1519,15 +1536,15 @@
     "location": "Newport Beach, CA USA",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Data-Strategy-Lead_R105778",
     "source": "workday",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-01",
     "metro": "Los Angeles",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-03",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Robert Half",
@@ -1553,7 +1570,7 @@
     "location": "Irvine, CA",
     "url": "https://www.roberthalf.com/us/en/job/irvine-ca/financial-analyst/00350-0013550472-usen",
     "source": "roberthalf",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-08",
     "metro": "Los Angeles",
     "pay_min": null,
     "pay_max": null,
@@ -2340,10 +2357,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-12",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Blackstone",
@@ -2374,10 +2391,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-07",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Blackstone",
@@ -2391,10 +2408,10 @@
     "pay_min": 100000,
     "pay_max": 140000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-12",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Blackstone",
@@ -2459,10 +2476,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Brookfield Asset Management",
@@ -6624,10 +6641,10 @@
     "pay_min": 85000,
     "pay_max": 95000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-13",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -6636,15 +6653,15 @@
     "location": "New York, NY (1271 AOA/6th Ave)",
     "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/DRS-Associate_R7566",
     "source": "workday",
-    "posted_date": "2026-11-19",
+    "posted_date": "2026-11-18",
     "metro": "NY + Jersey City",
     "pay_min": 120000,
     "pay_max": 200000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-19",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -6653,15 +6670,15 @@
     "location": "New York, NY (1271 AOA/6th Ave)",
     "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/Investment---Corporate-Banking---Corporate-Credit-Structuring-Associate_R7595",
     "source": "workday",
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-04",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -6670,15 +6687,15 @@
     "location": "New York, NY (1271 AOA/6th Ave)",
     "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/Investment---Corporate-Banking---Latin-America-DCM-Analyst_R7596",
     "source": "workday",
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-04",
     "metro": "NY + Jersey City",
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -6709,10 +6726,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-09",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -6726,10 +6743,27 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-09",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Moelis & Company",
+    "id": "wd-moelis-Experienced-Hires-/job/New-York/Associate--Investment-Banking---Pharma-Services---Med-Tech_REQ102358",
+    "title": "Associate, Investment Banking \u2013 Pharma Services & Med Tech",
+    "location": "New York",
+    "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/New-York/Associate--Investment-Banking---Pharma-Services---Med-Tech_REQ102358",
+    "source": "workday",
+    "posted_date": "2026-12-07",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-10-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6743,10 +6777,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6760,10 +6794,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6777,10 +6811,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Morgan Stanley",
@@ -7124,6 +7158,23 @@
   },
   {
     "firm": "PVH",
+    "id": "phenom-careers.pvh.com-PCAPCAUSR66850EXTERNALENUS",
+    "title": "Assistant Manager, Amazon Merchandising - Calvin Klein",
+    "location": "New York, New York, United States of America",
+    "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/New-York-NY-Calvin-Klein-Office/Assistant-Manager--Amazon-Merchandising---Calvin-Klein_R66850",
+    "source": "phenom",
+    "posted_date": "2026-11-24",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-24",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "PVH",
     "id": "phenom-careers.pvh.com-PCAPCAUSR67010EXTERNALENUS",
     "title": "Associate Merchandiser, Mens Wholesale - Tommy Hilfiger",
     "location": "New York, New York, United States of America",
@@ -7288,40 +7339,6 @@
     "pay_max": 200000,
     "pay_period": "year",
     "first_seen": "2026-09-23",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000189701EXTERNALENCA",
-    "title": "Associate, Global Investment Banking, Consumer & Retail",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Associate--Global-Investment-Banking--Consumer---Retail_R-0000189701-1",
-    "source": "phenom",
-    "posted_date": "2026-11-18",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-06",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000192835EXTERNALENCA",
-    "title": "Associate, Global Investment Banking, Healthcare",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Associate--Global-Investment-Banking--Healthcare_R-0000192835-2",
-    "source": "phenom",
-    "posted_date": "2026-11-17",
-    "metro": "NY + Jersey City",
-    "pay_min": 175000,
-    "pay_max": 225000,
-    "pay_period": "year",
-    "first_seen": "2026-11-16",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8398,23 +8415,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Truist Securities",
-    "id": "phenom-careers.truist.com-TBJTBFUSR0122529EXTERNALENUS",
-    "title": "Wealth Analyst II, Truist Investment Services, New York, NY",
-    "location": "New York, New York, USA",
-    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Wealth-Analyst-II--Truist-Investment-Services--New-York--NY_R0122529",
-    "source": "phenom",
-    "posted_date": "2026-12-04",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-05",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "U.S. Bancorp",
     "id": "wd-usbank-US_Bank_Careers-/job/New-York-NY/BTIG--Investment-Banking--Investment-Banking-Associate--Associate--M-A-_2026-0033970",
     "title": "BTIG: Investment Banking, Investment Banking Associate, Associate (M&A)",
@@ -8682,6 +8682,23 @@
     "pay_max": 120,
     "pay_period": "hour",
     "first_seen": "2026-10-30",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Franklin Templeton",
+    "id": "phenom-careers.franklintempleton.com-FTGFTMUS870290EXTERNALENUS",
+    "title": "FTI System Analyst",
+    "location": "San Mateo, California, United States of America",
+    "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/San-Mateo-California-United-States-of-America/FTI-System-Analyst_870290",
+    "source": "phenom",
+    "posted_date": "2026-12-01",
+    "metro": "SF / Bay Area",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-02",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -9416,23 +9433,6 @@
     "orig_first_seen": null,
     "first_seen": "2026-11-21",
     "is_new": false
-  },
-  {
-    "firm": "Aston Carter",
-    "id": "phenom-careers.astoncarter.com-ASCAUSJP006444977ENUS",
-    "title": "Financial Analyst \u00b7 Contract",
-    "location": "San Diego, California, USA",
-    "url": "https://careers.astoncarter.com/us/en/job/ASCAUSJP006444977ENUS",
-    "source": "phenom",
-    "posted_date": "2026-11-26",
-    "metro": "San Diego",
-    "pay_min": 33,
-    "pay_max": 40,
-    "pay_period": "hour",
-    "first_seen": "2026-11-26",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
   },
   {
     "firm": "Aston Carter",
