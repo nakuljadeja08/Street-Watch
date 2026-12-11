@@ -25,13 +25,13 @@
     "source": "workday",
     "posted_date": "2026-11-11",
     "metro": "Chicago",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-10",
-    "is_new": false,
+    "pay_min": 100000,
+    "pay_max": 110000,
+    "pay_period": "year",
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-10",
+    "is_new": false
   },
   {
     "firm": "Citizens Financial Group",
@@ -686,7 +686,7 @@
     "location": "Chicago, IL",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Equity-Research-Associate---Financial-Services-Group_R-100820",
     "source": "workday",
-    "posted_date": "2026-12-10",
+    "posted_date": "2026-12-09",
     "metro": "Chicago",
     "pay_min": 80000,
     "pay_max": 130000,
@@ -703,7 +703,7 @@
     "location": "Chicago, IL",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Investment-Banking-Associate---Services---Industrials_R-100808",
     "source": "workday",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-20",
     "metro": "Chicago",
     "pay_min": 135000,
     "pay_max": 225000,
@@ -1113,13 +1113,13 @@
     "source": "workday",
     "posted_date": "2026-12-04",
     "metro": "Los Angeles",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
+    "pay_min": 89649,
+    "pay_max": 143438,
+    "pay_period": "year",
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-04",
+    "is_new": false
   },
   {
     "firm": "Capital Group",
@@ -1371,10 +1371,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-24",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1388,10 +1388,10 @@
     "pay_min": 87000,
     "pay_max": 93000,
     "pay_period": "year",
-    "first_seen": "2026-11-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-27",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1405,10 +1405,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-26",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-26",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1422,10 +1422,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-03",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-03",
+    "is_new": false
   },
   {
     "firm": "RBC Capital Markets",
@@ -1587,7 +1587,7 @@
     "location": "New York, New York",
     "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/New-York-New-York/Associate_R0020266",
     "source": "workday",
-    "posted_date": "2026-12-11",
+    "posted_date": "2026-12-10",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
@@ -1604,7 +1604,7 @@
     "location": "New York, New York",
     "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/New-York-New-York/Associate--Energy-Transition_R0019867",
     "source": "workday",
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-04",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
@@ -1621,7 +1621,7 @@
     "location": "New York, New York",
     "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/New-York-New-York/Investment-Stewardship-Associate_R0020064",
     "source": "workday",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-24",
     "metro": "NY + Jersey City",
     "pay_min": 90000,
     "pay_max": 110000,
@@ -1759,9 +1759,9 @@
     "source": "workday",
     "posted_date": null,
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 95000,
+    "pay_max": 110000,
+    "pay_period": "year",
     "first_seen": "2026-09-15",
     "is_new": false,
     "repost_count": 0,
@@ -2255,10 +2255,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-19",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2272,10 +2272,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-12",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-12",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2289,10 +2289,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-28",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-28",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2306,10 +2306,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-07",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-07",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2323,10 +2323,10 @@
     "pay_min": 100000,
     "pay_max": 140000,
     "pay_period": "year",
-    "first_seen": "2026-11-12",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-12",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2357,10 +2357,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-05",
+    "is_new": false
   },
   {
     "firm": "Blue Owl Capital",
@@ -2371,13 +2371,13 @@
     "source": "workday",
     "posted_date": "2026-12-08",
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-11",
-    "is_new": true,
+    "pay_min": 150000,
+    "pay_max": 160000,
+    "pay_period": "year",
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-11",
+    "is_new": true
   },
   {
     "firm": "Brookfield Asset Management",
@@ -2488,7 +2488,7 @@
     "location": "New York, NY",
     "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Associate---2-Year_R-00275",
     "source": "workday",
-    "posted_date": "2026-11-14",
+    "posted_date": "2026-11-13",
     "metro": "NY + Jersey City",
     "pay_min": 150000,
     "pay_max": 150000,
@@ -2505,7 +2505,7 @@
     "location": "New York, NY",
     "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Investment-Associate--Private-Credit-Secondaries-and-Structured-Capital-Solutions_R-00092",
     "source": "workday",
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-04",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
@@ -3136,9 +3136,9 @@
     "source": "phenom",
     "posted_date": "2026-11-25",
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 85000,
+    "pay_max": 95000,
+    "pay_period": "year",
     "first_seen": "2026-11-25",
     "is_new": false,
     "repost_count": 0,
@@ -3173,10 +3173,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-20",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Goldman Sachs",
@@ -6573,10 +6573,10 @@
     "pay_min": 85000,
     "pay_max": 95000,
     "pay_period": "year",
-    "first_seen": "2026-11-13",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-13",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6590,10 +6590,10 @@
     "pay_min": 120000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-11-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-19",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6607,10 +6607,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-05",
+    "is_new": false
   },
   {
     "firm": "Mizuho",
@@ -6624,10 +6624,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "first_seen": "2026-12-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-05",
+    "is_new": false
   },
   {
     "firm": "Moelis & Company",
@@ -6636,15 +6636,15 @@
     "location": "New York",
     "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/New-York/Associate--Investment-Banking---Pharma-Services---Med-Tech_REQ102358",
     "source": "workday",
-    "posted_date": "2026-12-08",
+    "posted_date": "2026-12-07",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6653,15 +6653,15 @@
     "location": "New York",
     "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/New-York/Investment-Banking-Associate--Capital-Markets---New-York_REQ102205-1",
     "source": "workday",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-11-30",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6670,15 +6670,15 @@
     "location": "New York",
     "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/New-York/Investment-Banking-Associate--Data-Centers---Emerging-Telecom---New-York-City_REQ102265",
     "source": "workday",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-11-30",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -6687,15 +6687,15 @@
     "location": "New York",
     "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/New-York/Investment-Banking-Associate--Industrials---New-York_REQ102296",
     "source": "workday",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-11-30",
     "metro": "NY + Jersey City",
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Morgan Stanley",
@@ -6780,23 +6780,6 @@
     "repost_count": 0,
     "orig_first_seen": null,
     "first_seen": "2026-12-05",
-    "is_new": false
-  },
-  {
-    "firm": "Neuberger Berman",
-    "id": "wd-nb-NBCareers-/job/New-York-NY/Associate-General-Counsel_R0012354-1",
-    "title": "Associate General Counsel - Mutual Funds",
-    "location": "New York, NY",
-    "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/New-York-NY/Associate-General-Counsel_R0012354-1",
-    "source": "workday",
-    "posted_date": "2026-11-12",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-15",
     "is_new": false
   },
   {
@@ -6981,10 +6964,10 @@
     "pay_min": 80000,
     "pay_max": 100000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-18",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PJT Partners",
@@ -7029,9 +7012,9 @@
     "source": "workday",
     "posted_date": null,
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 120000,
+    "pay_max": 150000,
+    "pay_period": "year",
     "first_seen": "2026-12-10",
     "is_new": false,
     "repost_count": 0,
@@ -7066,10 +7049,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-18",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PJT Partners",
@@ -7083,10 +7066,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-18",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PJT Partners",
@@ -7117,10 +7100,10 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PVH",
@@ -7180,7 +7163,7 @@
     "location": "New York, NY",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2027-Investment-Banking-Analyst---Debt-Capital-Markets_R-100819",
     "source": "workday",
-    "posted_date": "2026-12-09",
+    "posted_date": "2026-12-08",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
@@ -7243,17 +7226,17 @@
   },
   {
     "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000191995EXTERNALENCA",
-    "title": "Analyst/Associate, Debt Capital Markets",
+    "id": "phenom-jobs.rbc.com-RBCAA0088R0000193148EXTERNALENCA",
+    "title": "Analyst, US Group Risk Management Rotational Program 2027",
     "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Analyst-Associate--Debt-Capital-Markets_R-0000191995",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/Analyst--US-Group-Risk-Management-Rotational-Program-2027_R-0000193148-1",
     "source": "phenom",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-01",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-04",
+    "first_seen": "2026-12-02",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -7441,6 +7424,23 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Saks Global",
+    "id": "phenom-careers.exemplarluxurygroup.com-SFAVUSR110275EXTERNALENUS",
+    "title": "Specialist, Category Growth, David Yurman",
+    "location": "New York, New York, United States of America",
+    "url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SF_0689_Saks-Direct/Specialist--Category-Growth--David-Yurman_R-110275",
+    "source": "phenom",
+    "posted_date": "2026-12-02",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-15",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -7814,10 +7814,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-10",
+    "is_new": false
   },
   {
     "firm": "Sixth Street",
@@ -7828,13 +7828,13 @@
     "source": "workday",
     "posted_date": "2026-12-09",
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-01",
-    "is_new": false,
+    "pay_min": 150000,
+    "pay_max": 200000,
+    "pay_period": "year",
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-01",
+    "is_new": false
   },
   {
     "firm": "Sixth Street",
@@ -7848,10 +7848,10 @@
     "pay_min": 150000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-12-01",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-01",
+    "is_new": false
   },
   {
     "firm": "Sixth Street",
@@ -7865,10 +7865,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "Sotheby's",
@@ -8246,29 +8246,12 @@
   },
   {
     "firm": "Tapestry",
-    "id": "wd-tapestry-Tapestry_Careers-/job/New-York-New-York-USA-Corporate-Headquarters/Assistant--Site-Merchandising_JR21839",
-    "title": "Assistant, Site Merchandising",
-    "location": "New York, New York, USA (Corporate Headquarters)",
-    "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Assistant--Site-Merchandising_JR21839",
-    "source": "workday",
-    "posted_date": "2026-11-11",
-    "metro": "NY + Jersey City",
-    "pay_min": 66500,
-    "pay_max": 72500,
-    "pay_period": "year",
-    "first_seen": "2026-11-10",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Tapestry",
     "id": "wd-tapestry-Tapestry_Careers-/job/New-York-New-York-USA-Corporate-Headquarters/Associate--Global-Merchandising_JR24633",
     "title": "Associate, Global Merchandising",
     "location": "New York, New York, USA (Corporate Headquarters)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Associate--Global-Merchandising_JR24633",
     "source": "workday",
-    "posted_date": "2026-12-11",
+    "posted_date": "2026-12-10",
     "metro": "NY + Jersey City",
     "pay_min": 70000,
     "pay_max": 85000,
@@ -8285,7 +8268,7 @@
     "location": "New York, New York, USA (Corporate Headquarters)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Design-Apprentice-Digital-Product-Creation_JR22550",
     "source": "workday",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-16",
     "metro": "NY + Jersey City",
     "pay_min": 26,
     "pay_max": 26,
@@ -8308,23 +8291,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-17",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Truist Securities",
-    "id": "phenom-careers.truist.com-TBJTBFUSR0121746EXTERNALENUS",
-    "title": "Brokerage Registered Client Service Associate",
-    "location": "New York, New York, USA",
-    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Brokerage-Registered-Client-Service-Associate_R0121746",
-    "source": "phenom",
-    "posted_date": "2026-11-12",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-13",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8359,6 +8325,23 @@
     "pay_max": 100000,
     "pay_period": "year",
     "first_seen": "2026-11-19",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Truist Securities",
+    "id": "phenom-careers.truist.com-TBJTBFUSR0122529EXTERNALENUS",
+    "title": "Wealth Analyst II, Truist Investment Services, New York, NY",
+    "location": "New York, New York, USA",
+    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Wealth-Analyst-II--Truist-Investment-Services--New-York--NY_R0122529",
+    "source": "phenom",
+    "posted_date": "2026-12-04",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-05",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8576,13 +8559,13 @@
     "source": "workday",
     "posted_date": "2026-12-09",
     "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-11",
-    "is_new": true,
+    "pay_min": 90000,
+    "pay_max": 175000,
+    "pay_period": "year",
     "repost_count": 1,
-    "orig_first_seen": "2026-09-15"
+    "orig_first_seen": "2026-09-15",
+    "first_seen": "2026-12-11",
+    "is_new": true
   },
   {
     "firm": "Citi",
@@ -8625,7 +8608,7 @@
     "location": "SF - 2 Folsom",
     "url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Assistant-Merchandiser_R225231",
     "source": "workday",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-03",
     "metro": "SF / Bay Area",
     "pay_min": null,
     "pay_max": null,
@@ -8647,10 +8630,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-12",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Goldman Sachs",
@@ -9028,44 +9011,10 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00412-9504423924-usen",
-    "title": "Fund Accounting Analyst at Growing Investment Firm \u00b7 Direct hire",
-    "location": "Menlo Park, CA",
-    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/fund-accounting-analyst-at-growing-investment-firm/00412-9504423924-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-25",
-    "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-06",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Robert Half",
-    "id": "roberthalf-00412-9504423923-usen",
-    "title": "Fund Operations Analyst at Thriving Investment Firm \u00b7 Direct hire",
-    "location": "Menlo Park, CA",
-    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/fund-operations-analyst-at-thriving-investment-firm/00412-9504423923-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-25",
-    "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-22",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Robert Half",
-    "id": "roberthalf-00412-9504433123-usen",
+    "id": "roberthalf-00412-9504433124-usen",
     "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
-    "location": "San Francisco, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
+    "location": "San Mateo, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
     "source": "roberthalf",
     "posted_date": "2026-11-30",
     "metro": "SF / Bay Area",
@@ -9079,10 +9028,10 @@
   },
   {
     "firm": "Robert Half",
-    "id": "roberthalf-00412-9504433124-usen",
+    "id": "roberthalf-00412-9504433123-usen",
     "title": "Investment Accounting Analyst $115K $130K + 20 30% Bonus \u00b7 Direct hire",
-    "location": "San Mateo, CA",
-    "url": "https://www.roberthalf.com/us/en/job/san-mateo-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433124-usen",
+    "location": "San Francisco, CA",
+    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/investment-accounting-analyst-115k-130k-20-30-bonus/00412-9504433123-usen",
     "source": "roberthalf",
     "posted_date": "2026-11-30",
     "metro": "SF / Bay Area",
@@ -9305,7 +9254,7 @@
     "location": "San Diego, California",
     "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/San-Diego-California/Private-Wealth-Associate_R0020334-2",
     "source": "workday",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-11-30",
     "metro": "San Diego",
     "pay_min": 77000,
     "pay_max": 84000,
