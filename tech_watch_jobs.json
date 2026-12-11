@@ -54,24 +54,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "State Street",
-    "id": "wd-statestreet-Global-/job/Quincy-Massachusetts/Technology-Financial-Operations-Data-Analytics---BI-Engineer_R-796407",
-    "title": "Technology Financial Operations Data Analytics & BI Engineer",
-    "location": "Quincy, Massachusetts",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Technology-Financial-Operations-Data-Analytics---BI-Engineer_R-796407",
-    "source": "workday",
-    "posted_date": "2026-11-02",
-    "metro": "Boston",
-    "sector": "Finance",
-    "pay_min": 70000,
-    "pay_max": 118750,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-10-22",
-    "is_new": false
-  },
-  {
     "firm": "Capital Group",
     "id": "wd-capgroup-capitalgroupcareers-/job/Charlotte/Platform-Engineer-IV_JR6886",
     "title": "AI Platform Engineer",
@@ -88,24 +70,6 @@
     "orig_first_seen": null,
     "first_seen": "2026-11-02",
     "is_new": false
-  },
-  {
-    "firm": "Robert Half",
-    "id": "roberthalf-01300-0013433936-usen",
-    "title": "Data Engineer \u00b7 Direct hire",
-    "location": "Chicago, IL",
-    "url": "https://www.roberthalf.com/us/en/job/chicago-il/data-engineer/01300-0013433936-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-09",
-    "metro": "Chicago",
-    "sector": "Agency",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
   },
   {
     "firm": "Google",
@@ -222,7 +186,7 @@
     "location": "McLean, VA; Richmond, VA; New York, NY; Wilmington, DE",
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
     "source": "workday",
-    "posted_date": "2026-11-12",
+    "posted_date": "2026-11-13",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": 179400,
@@ -289,24 +253,6 @@
   },
   {
     "firm": "FanDuel",
-    "id": "gh-fanduel-8368191",
-    "title": "Analytics Engineer",
-    "location": "New York City",
-    "url": "https://www.fanduel.careers/open-positions?gh_jid=8368191",
-    "source": "greenhouse",
-    "posted_date": "2026-11-12",
-    "metro": "NYC Area",
-    "sector": "Tech",
-    "pay_min": 116000,
-    "pay_max": 145000,
-    "pay_period": "year",
-    "first_seen": "2026-11-12",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "FanDuel",
     "id": "gh-fanduel-8357302",
     "title": "Analytics Engineer",
     "location": "New York City",
@@ -319,6 +265,24 @@
     "pay_max": 122000,
     "pay_period": "year",
     "first_seen": "2026-11-13",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "FanDuel",
+    "id": "gh-fanduel-8368191",
+    "title": "Analytics Engineer",
+    "location": "New York City",
+    "url": "https://www.fanduel.careers/open-positions?gh_jid=8368191",
+    "source": "greenhouse",
+    "posted_date": "2026-11-12",
+    "metro": "NYC Area",
+    "sector": "Tech",
+    "pay_min": 116000,
+    "pay_max": 145000,
+    "pay_period": "year",
+    "first_seen": "2026-11-12",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -576,24 +540,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Santander",
-    "id": "santander-104348327888",
-    "title": "BI developer (Qlik/Power BI)",
-    "location": "New York, NY",
-    "url": "https://www.santandercareers.com/job/new-york/bi-developer-qlik-power-bi/1771/104348327888",
-    "source": "santander",
-    "posted_date": "2026-12-08",
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": 145000,
-    "pay_max": 180000,
-    "pay_period": "year",
-    "first_seen": "2026-12-08",
-    "is_new": false,
-    "repost_count": 1,
-    "orig_first_seen": "2026-10-27"
-  },
-  {
     "firm": "Stripe",
     "id": "gh-stripe-8430938",
     "title": "Analytics Engineer",
@@ -630,24 +576,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Tower Research Capital",
-    "id": "gh-towerresearchcapital-8446984",
-    "title": "AI Data Engineer",
-    "location": "New York",
-    "url": "https://www.tower-research.com/open-positions/?gh_jid=8446984",
-    "source": "greenhouse",
-    "posted_date": "2026-12-08",
-    "metro": "NYC Area",
-    "sector": "Finance",
-    "pay_min": 180000,
-    "pay_max": 200000,
-    "pay_period": "year",
-    "first_seen": "2026-12-08",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Chewy",
     "id": "wd-chewy-External-/job/Clayton-IN/Business-Intelligence-Engineer-II_R30750",
     "title": "Business Intelligence Engineer II - Fulfillment Operations",
@@ -660,10 +588,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-24",
+    "is_new": false
   },
   {
     "firm": "Cohere",
@@ -732,10 +660,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-30",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-30",
+    "is_new": false
   },
   {
     "firm": "Goldman Sachs",
@@ -1008,24 +936,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Affirm",
-    "id": "gh-affirm-8201469003",
-    "title": "Software Engineer I, Backend (Streaming Infra)",
-    "location": "Remote US",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "Remote (US)",
-    "sector": "Fintech",
-    "pay_min": 115000,
-    "pay_max": 180000,
-    "pay_period": "year",
-    "first_seen": "2026-11-21",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Allstate",
     "id": "wd-allstate-allstate_careers-/job/US---Remote/Managing-Engineer--Data-Engineering_R35362-1",
     "title": "Managing Engineer, Data Engineering",
@@ -1038,10 +948,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-05",
+    "is_new": false
   },
   {
     "firm": "Coinbase",
@@ -1220,6 +1130,24 @@
     "pay_period": "year",
     "first_seen": "2026-10-27",
     "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Apple",
+    "id": "apple-200698920",
+    "title": "Data Engineer, Apple Ads",
+    "location": "Cupertino, United States of America",
+    "url": "https://jobs.apple.com/en-us/details/200698920/data-engineer-apple-ads",
+    "source": "apple",
+    "posted_date": "2026-12-10",
+    "metro": "SF Bay Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-11",
+    "is_new": true,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1615,7 +1543,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-10",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1651,7 +1579,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-10",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1896,7 +1824,7 @@
     "location": "California - San Francisco",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
     "source": "workday",
-    "posted_date": "2026-12-08",
+    "posted_date": "2026-12-09",
     "metro": "SF Bay Area",
     "sector": "Tech",
     "pay_min": 148500,
@@ -2227,7 +2155,7 @@
     "pay_max": 234240,
     "pay_period": "year",
     "first_seen": "2026-12-10",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 1,
     "orig_first_seen": "2026-10-19"
   },
@@ -2274,7 +2202,7 @@
     "location": "Indiana - Indianapolis; Colorado - Denver; Georgia - Atlanta; Texas - Dallas",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Software-Engineer--Data---Observability-Platforms---MTS-SMTS_JR360029",
     "source": "workday",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-08",
     "metro": "Texas",
     "sector": "Tech",
     "pay_min": 117200,
@@ -2284,23 +2212,5 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "Visa",
-    "id": "wd-visa-Visa-/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W",
-    "title": "Associate Data Engineer, AI Studio",
-    "location": "US - Austin, TX",
-    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W",
-    "source": "workday",
-    "posted_date": "2026-11-25",
-    "metro": "Texas",
-    "sector": "Fintech",
-    "pay_min": 86500,
-    "pay_max": 134400,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-25",
-    "is_new": false
   }
 ]
