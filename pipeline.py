@@ -311,7 +311,40 @@ _VP_RE = re.compile(r'\b(?:a|s|sa|e)?vp\b', re.I)
 _SR_RE = re.compile(r'\bsr\b|\bsenior\b', re.I)
 
 STATE_FILE = ".street_watch_state.json"
-NEWSLETTER_SENT_KEY = "__newsletter_sent__"   # state-file key: UTC date of the last delivered newsletter
+# State-file key: America/New_York date of the last delivered newsletter.
+# (Was "__newsletter_sent__" holding a UTC date: a backup cron GitHub started at
+# 7-11pm ET was already "tomorrow" in UTC, so it mailed at night and the real
+# 07:30 ET run then skipped — Dec 2026. New key so old UTC values can't block.)
+NEWSLETTER_SENT_KEY = "__newsletter_sent_et__"
+NEWSLETTER_WINDOW_ET = (7, 12)   # only mail between 07:00 and 11:59 ET (trigger: 07:30)
+
+
+def _now_et():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/New_York"))
+    except Exception:   # no tz database (e.g. Windows without tzdata): EST
+        return datetime.now(timezone(timedelta(hours=-5)))
+
+
+def newsletter_skip_reason(state, now=None):
+    """Why this run must NOT mail (None = go ahead). Mails once per ET day and
+    only in the morning window, so GitHub's late-running backup crons refresh
+    the board without sending a night-time email. NEWSLETTER_FORCE=1 overrides."""
+    if os.getenv("NEWSLETTER_FORCE", "") in ("1", "true", "yes"):
+        return None
+    now = now or _now_et()
+    day = now.strftime("%Y-%m-%d")
+    if state.get(NEWSLETTER_SENT_KEY) == day:
+        return f"already sent today ({day} ET)"
+    lo, hi = NEWSLETTER_WINDOW_ET
+    if not (lo <= now.hour < hi):
+        return f"outside the {lo:02d}:00-{hi:02d}:00 ET send window (now {now:%H:%M} ET)"
+    return None
+
+
+def mark_newsletter_sent(state, now=None):
+    state[NEWSLETTER_SENT_KEY] = (now or _now_et()).strftime("%Y-%m-%d")
 
 
 # ---------------------------------------------------------------- fetchers
@@ -3624,10 +3657,11 @@ def main():
     # Several triggers can fire on the same day (backup crons, a late GitHub
     # schedule, an external dispatch, a manual run) — only the first one mails.
     # NEWSLETTER_FORCE=1 overrides for a deliberate re-send.
-    if state.get(NEWSLETTER_SENT_KEY) == today and os.getenv("NEWSLETTER_FORCE", "") not in ("1", "true", "yes"):
-        print(f"Newsletter already sent today ({today}) — skipping (set NEWSLETTER_FORCE=1 to re-send).")
+    skip = newsletter_skip_reason(state)
+    if skip:
+        print(f"Newsletter not sent: {skip} (set NEWSLETTER_FORCE=1 to send anyway).")
     elif send_newsletter(jobs, today, trends, taken):
-        state[NEWSLETTER_SENT_KEY] = today
+        mark_newsletter_sent(state)
         json.dump(state, open(STATE_FILE, "w"))
 
     print(f"\n=== {today}: {len(jobs)} roles ({new} new) ===")

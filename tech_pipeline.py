@@ -1204,12 +1204,13 @@ def main():
     json.dump(trends, open(TRENDS_FILE, "w"), separators=(",", ":"))
     P.push_trends(day_rows, table=TABLES["trends"])
 
-    if state.get(P.NEWSLETTER_SENT_KEY) == today and os.getenv("NEWSLETTER_FORCE", "") not in ("1", "true", "yes"):
-        print(f"Tech newsletter already sent today ({today}) — skipping (set NEWSLETTER_FORCE=1 to re-send).")
+    skip = P.newsletter_skip_reason(state)
+    if skip:
+        print(f"Tech newsletter not sent: {skip} (set NEWSLETTER_FORCE=1 to send anyway).")
     elif os.getenv("TECH_NEWSLETTER", "1") in ("0", "false", "no"):
         print("Tech newsletter disabled (TECH_NEWSLETTER=0).")
     elif send_newsletter(jobs, today, trends, taken):
-        state[P.NEWSLETTER_SENT_KEY] = today
+        P.mark_newsletter_sent(state)
         json.dump(state, open(STATE_FILE, "w"))
 
     print(f"\n=== {today}: {len(jobs)} data roles ({new} new) ===")
