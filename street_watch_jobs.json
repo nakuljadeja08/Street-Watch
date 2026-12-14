@@ -584,7 +584,7 @@
     "location": "Chicago, IL",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Equity-Research-Associate---Financial-Services-Group_R-100820",
     "source": "workday",
-    "posted_date": "2026-12-10",
+    "posted_date": "2026-12-09",
     "metro": "Chicago",
     "pay_min": 80000,
     "pay_max": 130000,
@@ -601,7 +601,7 @@
     "location": "Chicago, IL",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Investment-Banking-Associate---Services---Industrials_R-100808",
     "source": "workday",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-20",
     "metro": "Chicago",
     "pay_min": 135000,
     "pay_max": 225000,
@@ -963,10 +963,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-03",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-03",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -980,10 +980,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-24",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -1218,10 +1218,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-08",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-08",
+    "is_new": false
   },
   {
     "firm": "PIMCO",
@@ -1473,10 +1473,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-11",
-    "is_new": false,
     "repost_count": 1,
-    "orig_first_seen": "2026-10-27"
+    "orig_first_seen": "2026-10-27",
+    "first_seen": "2026-12-11",
+    "is_new": false
   },
   {
     "firm": "AllianceBernstein",
@@ -1490,10 +1490,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-04",
+    "is_new": false
   },
   {
     "firm": "AllianceBernstein",
@@ -1524,10 +1524,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-02",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1541,10 +1541,10 @@
     "pay_min": 175000,
     "pay_max": 200000,
     "pay_period": "year",
-    "first_seen": "2026-12-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-02",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1558,10 +1558,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "first_seen": "2026-09-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-16",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1575,10 +1575,10 @@
     "pay_min": 120000,
     "pay_max": 160000,
     "pay_period": "year",
-    "first_seen": "2026-11-25",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-25",
+    "is_new": false
   },
   {
     "firm": "Apollo Global Management",
@@ -1592,10 +1592,10 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "first_seen": "2026-09-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-15",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -1660,10 +1660,10 @@
     "pay_min": 80000,
     "pay_max": 120000,
     "pay_period": "year",
-    "first_seen": "2026-12-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-02",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -1677,10 +1677,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-17",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -1694,10 +1694,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-17",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -1711,10 +1711,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-12",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-12",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -2136,10 +2136,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-19",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2153,10 +2153,10 @@
     "pay_min": 85000,
     "pay_max": 115000,
     "pay_period": "year",
-    "first_seen": "2026-11-12",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-12",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2170,10 +2170,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-28",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-28",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2187,10 +2187,10 @@
     "pay_min": 138000,
     "pay_max": 185000,
     "pay_period": "year",
-    "first_seen": "2026-12-07",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-07",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2204,10 +2204,10 @@
     "pay_min": 100000,
     "pay_max": 140000,
     "pay_period": "year",
-    "first_seen": "2026-11-12",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-12",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2221,10 +2221,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-17",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2238,10 +2238,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-05",
+    "is_new": false
   },
   {
     "firm": "Blackstone",
@@ -2255,10 +2255,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-05",
+    "is_new": false
   },
   {
     "firm": "Blue Owl Capital",
@@ -2272,10 +2272,10 @@
     "pay_min": 150000,
     "pay_max": 160000,
     "pay_period": "year",
-    "first_seen": "2026-12-11",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-11",
+    "is_new": false
   },
   {
     "firm": "Brookfield Asset Management",
@@ -2374,10 +2374,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Chime",
@@ -3282,40 +3282,6 @@
   },
   {
     "firm": "Goldman Sachs",
-    "id": "gs-186946_GS_EARLY_CAREER",
-    "title": "Asset & Wealth Management, GS Ayco, Executive Wealth, Financial Planner Analyst - Albany",
-    "location": "Albany, NY, United States",
-    "url": "https://higher.gs.com/roles/186946",
-    "source": "goldman",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 62500,
-    "pay_max": 70000,
-    "pay_period": "year",
-    "first_seen": "2026-10-23",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Goldman Sachs",
-    "id": "gs-187278_GS_EARLY_CAREER",
-    "title": "Asset & Wealth Management, GS Ayco, Financial Wellness Coach, Analyst - Albany",
-    "location": "Albany, NY, United States",
-    "url": "https://higher.gs.com/roles/187278",
-    "source": "goldman",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 62500,
-    "pay_max": 70000,
-    "pay_period": "year",
-    "first_seen": "2026-10-23",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Goldman Sachs",
     "id": "gs-187507_GS_MID_CAREER",
     "title": "Asset & Wealth Management, Goldman Sachs Trust Company, Assistant Trust Officer for Estates - New York (Associate)",
     "location": "New York, NY, United States",
@@ -3480,23 +3446,6 @@
     "pay_max": 160000,
     "pay_period": "year",
     "first_seen": "2026-09-23",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Goldman Sachs",
-    "id": "gs-187452_GS_EARLY_CAREER",
-    "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Family Office Accounting and Bill Pay, Analyst -Albany",
-    "location": "Albany, NY, United States",
-    "url": "https://higher.gs.com/roles/187452",
-    "source": "goldman",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 55000,
-    "pay_max": 70500,
-    "pay_period": "year",
-    "first_seen": "2026-11-04",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -6709,10 +6658,10 @@
     "pay_min": 80000,
     "pay_max": 100000,
     "pay_period": "year",
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6726,10 +6675,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-10",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6743,10 +6692,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-10-22",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-22",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6760,10 +6709,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-12-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-10",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6777,10 +6726,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "first_seen": "2026-10-26",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-26",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6794,10 +6743,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6811,10 +6760,10 @@
     "pay_min": 200000,
     "pay_max": 250000,
     "pay_period": "year",
-    "first_seen": "2026-09-18",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-18",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6828,10 +6777,10 @@
     "pay_min": 95000,
     "pay_max": 105000,
     "pay_period": "year",
-    "first_seen": "2026-12-03",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-03",
+    "is_new": false
   },
   {
     "firm": "PJT Partners",
@@ -6845,10 +6794,10 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "first_seen": "2026-10-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-02",
+    "is_new": false
   },
   {
     "firm": "PVH",
@@ -6925,7 +6874,7 @@
     "location": "New York, NY",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2027-Investment-Banking-Analyst---Debt-Capital-Markets_R-100819",
     "source": "workday",
-    "posted_date": "2026-12-09",
+    "posted_date": "2026-12-08",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
@@ -6942,7 +6891,7 @@
     "location": "New York, NY",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Equity-Research-Associate---Biotechnology_R-100827",
     "source": "workday",
-    "posted_date": "2026-12-12",
+    "posted_date": "2026-12-11",
     "metro": "NY + Jersey City",
     "pay_min": 80000,
     "pay_max": 130000,
@@ -6959,7 +6908,7 @@
     "location": "New York, NY",
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Equity-Research-Associate---Life-Science-Tools---Labs_R-100828",
     "source": "workday",
-    "posted_date": "2026-12-12",
+    "posted_date": "2026-12-11",
     "metro": "NY + Jersey City",
     "pay_min": 80000,
     "pay_max": 130000,
@@ -7039,51 +6988,17 @@
   },
   {
     "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000191995EXTERNALENCA",
-    "title": "Analyst/Associate, Debt Capital Markets",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Analyst-Associate--Debt-Capital-Markets_R-0000191995",
+    "id": "phenom-jobs.rbc.com-RBCAA0088R0000191184EXTERNALENCA",
+    "title": "Manager, Security Governance and Business Operations Consultant (Global Security)",
+    "location": "Jersey City, New Jersey, United States of America",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/Jersey-City-New-Jersey-United-States-of-America/Manager--Security-Governance-and-Business-Operations-Consultant--Global-Security-_R-0000191184-1",
     "source": "phenom",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-11-18",
     "metro": "NY + Jersey City",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-04",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000189701EXTERNALENCA",
-    "title": "Associate, Global Investment Banking, Consumer & Retail",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Associate--Global-Investment-Banking--Consumer---Retail_R-0000189701-1",
-    "source": "phenom",
-    "posted_date": "2026-11-18",
-    "metro": "NY + Jersey City",
-    "pay_min": 175000,
-    "pay_max": 225000,
-    "pay_period": "year",
-    "first_seen": "2026-10-06",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "RBC Capital Markets",
-    "id": "phenom-jobs.rbc.com-RBCAA0088R0000192835EXTERNALENCA",
-    "title": "Associate, Global Investment Banking, Healthcare",
-    "location": "New York, New York, United States of America",
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Associate--Global-Investment-Banking--Healthcare_R-0000192835-2",
-    "source": "phenom",
-    "posted_date": "2026-11-17",
-    "metro": "NY + Jersey City",
-    "pay_min": 175000,
-    "pay_max": 225000,
-    "pay_period": "year",
-    "first_seen": "2026-11-16",
+    "first_seen": "2026-11-19",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -7169,6 +7084,40 @@
     "pay_max": 45,
     "pay_period": "hour",
     "first_seen": "2026-12-04",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Richemont",
+    "id": "wd-richemont-Richemont-/job/NEW-YORK/Marketing---Communications-Coordinator_JR136776",
+    "title": "Marketing & Communications Coordinator",
+    "location": "NEW YORK",
+    "url": "https://richemont.wd3.myworkdayjobs.com/Richemont/job/NEW-YORK/Marketing---Communications-Coordinator_JR136776",
+    "source": "workday",
+    "posted_date": "2026-12-09",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-14",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Richemont",
+    "id": "wd-richemont-Richemont-/job/NEW-YORK/Merchandiser_JR135388",
+    "title": "Merchandiser",
+    "location": "NEW YORK",
+    "url": "https://richemont.wd3.myworkdayjobs.com/Richemont/job/NEW-YORK/Merchandiser_JR135388",
+    "source": "workday",
+    "posted_date": "2026-12-09",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-10-28",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8030,7 +7979,7 @@
     "location": "New York, New York, USA (Corporate Headquarters)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Associate--Global-Merchandising_JR24633",
     "source": "workday",
-    "posted_date": "2026-12-11",
+    "posted_date": "2026-12-10",
     "metro": "NY + Jersey City",
     "pay_min": 70000,
     "pay_max": 85000,
@@ -8047,7 +7996,7 @@
     "location": "New York, New York, USA (Corporate Headquarters)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Design-Apprentice-Digital-Product-Creation_JR22550",
     "source": "workday",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-16",
     "metro": "NY + Jersey City",
     "pay_min": 26,
     "pay_max": 26,
@@ -8070,6 +8019,40 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-17",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Truist Securities",
+    "id": "phenom-careers.truist.com-TBJTBFUSR0121561EXTERNALENUS",
+    "title": "CRE Associate I",
+    "location": "New York, New York, USA",
+    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Commercial-Real-Estate-Banker-I_R0121561",
+    "source": "phenom",
+    "posted_date": "2026-12-11",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-10",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Truist Securities",
+    "id": "phenom-careers.truist.com-TBJTBFUSR0121977EXTERNALENUS",
+    "title": "Securitized Products Originations Analyst I",
+    "location": "New York, New York, USA",
+    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Securitized-Products-Originations-Analyst-I_R0121977",
+    "source": "phenom",
+    "posted_date": "2026-11-23",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-19",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -8307,10 +8290,10 @@
     "pay_min": 90000,
     "pay_max": 175000,
     "pay_period": "year",
-    "first_seen": "2026-12-11",
-    "is_new": false,
     "repost_count": 1,
-    "orig_first_seen": "2026-09-15"
+    "orig_first_seen": "2026-09-15",
+    "first_seen": "2026-12-11",
+    "is_new": false
   },
   {
     "firm": "Citi",
@@ -8330,21 +8313,38 @@
     "orig_first_seen": null
   },
   {
+    "firm": "Franklin Templeton",
+    "id": "phenom-careers.franklintempleton.com-FTGFTMUS870290EXTERNALENUS",
+    "title": "FTI System Analyst",
+    "location": "San Mateo, California, United States of America",
+    "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/San-Mateo-California-United-States-of-America/FTI-System-Analyst_870290",
+    "source": "phenom",
+    "posted_date": "2026-12-01",
+    "metro": "SF / Bay Area",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-02",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Gap Inc.",
     "id": "wd-gapinc-GAPINC-/job/SF---2-Folsom/Assistant-Merchandiser_R225231",
     "title": "Assistant Merchandiser",
     "location": "SF - 2 Folsom",
     "url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Assistant-Merchandiser_R225231",
     "source": "workday",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-03",
     "metro": "SF / Bay Area",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-04",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Goldman Sachs",
@@ -8477,10 +8477,10 @@
     "pay_min": 120000,
     "pay_max": 150000,
     "pay_period": "year",
-    "first_seen": "2026-10-10",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-10",
+    "is_new": false
   },
   {
     "firm": "Plaid",
