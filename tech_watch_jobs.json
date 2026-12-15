@@ -12,10 +12,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-22",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-22",
+    "is_new": false
   },
   {
     "firm": "FanDuel",
@@ -102,8 +102,26 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
+    "repost_count": 0,
+    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false,
+    "is_new": false
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-2---Reston--VA---Freewheel_R450338-1",
+    "title": "Data Engineer 2 - Reston, VA - Freewheel",
+    "location": "VA - Reston, 11951 Freedom Dr Ste 900",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-2---Reston--VA---Freewheel_R450338-1",
+    "source": "workday",
+    "posted_date": "2026-12-14",
+    "metro": "DC / Virginia",
+    "sector": "Tech",
+    "pay_min": 97222,
+    "pay_max": 145833,
+    "pay_period": "year",
+    "first_seen": "2026-12-15",
+    "is_new": true,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -240,16 +258,16 @@
     "location": "New York, NY",
     "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Data-Engineer_R-00280",
     "source": "workday",
-    "posted_date": "2026-11-13",
+    "posted_date": "2026-11-14",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Cloaked",
@@ -474,16 +492,16 @@
     "location": "MetroPark",
     "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/MetroPark/Cloud-Data-Engineer_R7127",
     "source": "workday",
-    "posted_date": "2026-11-13",
+    "posted_date": "2026-11-14",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "MotherDuck",
@@ -636,16 +654,16 @@
     "location": "PA - Philadelphia, 1701 John F Kennedy Blvd",
     "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Production-Reliability-Engineer-II_R447167",
     "source": "workday",
-    "posted_date": "2026-12-09",
+    "posted_date": "2026-12-08",
     "metro": "Other US",
     "sector": "Tech",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-08",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "FIS",
@@ -660,10 +678,28 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-14",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "FactSet",
+    "id": "wd-factset-FactSetCareers-/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Software-Engineer---AI-Foundry-Data-Foundation-Knowledge-Services_R34094",
+    "title": "Software Engineer \u2013 AI Foundry Data Foundation Knowledge Services",
+    "location": "India, Hyderabad, DVS, SEZ-1 \u2013 Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Software-Engineer---AI-Foundry-Data-Foundation-Knowledge-Services_R34094",
+    "source": "workday",
+    "posted_date": "2026-12-15",
+    "metro": "Other US",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-14",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Fidelity",
@@ -696,10 +732,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-12",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Goldman Sachs",
@@ -1380,10 +1416,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Discord",
@@ -1614,10 +1650,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "NVIDIA",
@@ -1632,10 +1668,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-26",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-26",
+    "is_new": false
   },
   {
     "firm": "OpenAI",
@@ -1878,7 +1914,7 @@
     "location": "California - San Francisco",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
     "source": "workday",
-    "posted_date": "2026-12-09",
+    "posted_date": "2026-12-08",
     "metro": "SF Bay Area",
     "sector": "Tech",
     "pay_min": 148500,
@@ -2298,9 +2334,9 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   }
 ]
