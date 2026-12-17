@@ -1,5 +1,23 @@
 [
   {
+    "firm": "Equifax",
+    "id": "wd-equifax-External-/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
+    "title": "Software Engineer (Java and Big Data)",
+    "location": "USA - Georgia - Alpharetta - 30005",
+    "url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
+    "source": "workday",
+    "posted_date": "2026-11-16",
+    "metro": "Atlanta",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-10-22",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "FanDuel",
     "id": "gh-fanduel-8267158",
     "title": "Data Engineer",
@@ -120,10 +138,10 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apple",
@@ -240,7 +258,7 @@
     "location": "McLean, VA; Richmond, VA; New York, NY; Wilmington, DE",
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
     "source": "workday",
-    "posted_date": "2026-11-15",
+    "posted_date": "2026-11-16",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": 179400,
@@ -307,24 +325,6 @@
   },
   {
     "firm": "Meta",
-    "id": "meta-1173031435454273",
-    "title": "Data Engineer",
-    "location": "New York, NY",
-    "url": "https://www.metacareers.com/profile/job_details/1173031435454273",
-    "source": "meta",
-    "posted_date": null,
-    "metro": "NYC Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Meta",
     "id": "meta-1112309651311277",
     "title": "Data Engineer, Meta Superintelligence Labs (Mobile Client)",
     "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
@@ -345,7 +345,7 @@
     "firm": "Meta",
     "id": "meta-438521235471941",
     "title": "Data Engineer, Product Analytics",
-    "location": "Bellevue, WA; Menlo Park, CA; Burlingame, CA; Washington, DC; New York, NY",
+    "location": "Bellevue, WA; Redmond, WA; Menlo Park, CA; Burlingame, CA; Washington, DC; New York, NY",
     "url": "https://www.metacareers.com/profile/job_details/438521235471941",
     "source": "meta",
     "posted_date": null,
@@ -381,7 +381,7 @@
     "firm": "Meta",
     "id": "meta-1283364266159062",
     "title": "Data Engineer, Product Analytics",
-    "location": "Sunnyvale, CA; Remote, US; Bellevue, WA; Redmond, WA; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA",
+    "location": "Sunnyvale, CA; Remote, US; Bellevue, WA; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA",
     "url": "https://www.metacareers.com/profile/job_details/1283364266159062",
     "source": "meta",
     "posted_date": null,
@@ -540,24 +540,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Comcast",
-    "id": "wd-comcast-Comcast_Careers-/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Production-Reliability-Engineer-II_R447167",
-    "title": "Data Production Reliability Engineer II",
-    "location": "PA - Philadelphia, 1701 John F Kennedy Blvd",
-    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Production-Reliability-Engineer-II_R447167",
-    "source": "workday",
-    "posted_date": "2026-12-08",
-    "metro": "Other US",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-12-08",
-    "is_new": false
-  },
-  {
     "firm": "FIS",
     "id": "wd-fis-SearchJobs-/job/IND-BNGL-FL2-3-TWR-3/Database-Engineer--SQL-DBA-_JR0311120",
     "title": "Database Engineer (SQL DBA)",
@@ -570,10 +552,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-14",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-14",
+    "is_new": false
   },
   {
     "firm": "FactSet",
@@ -888,7 +870,7 @@
     "location": "US - Remote",
     "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Data-Engineering_R35362-1",
     "source": "workday",
-    "posted_date": "2026-11-15",
+    "posted_date": "2026-11-16",
     "metro": "Remote (US)",
     "sector": "Finance",
     "pay_min": null,
@@ -1224,6 +1206,24 @@
     "orig_first_seen": "2026-09-27"
   },
   {
+    "firm": "Cadence",
+    "id": "wd-cadence-External_Careers-/job/SAN-JOSE/Data-Warehouse-Engineer_R51065",
+    "title": "Data Warehouse Engineer",
+    "location": "SAN JOSE",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Data-Warehouse-Engineer_R51065",
+    "source": "workday",
+    "posted_date": "2026-11-16",
+    "metro": "SF Bay Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Discord",
     "id": "gh-discord-8942144002",
     "title": "Data Engineer",
@@ -1273,6 +1273,24 @@
     "pay_max": 450000,
     "pay_period": "year",
     "first_seen": "2026-11-02",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "KLA",
+    "id": "wd-kla-Search-/job/Milpitas-CA/Agentic-AI-Software-Engineer---Equipment-Data-Analytics_2641710",
+    "title": "Agentic AI Software Engineer - Equipment Data Analytics",
+    "location": "Milpitas, CA",
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Agentic-AI-Software-Engineer---Equipment-Data-Analytics_2641710",
+    "source": "workday",
+    "posted_date": "2026-12-09",
+    "metro": "SF Bay Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-17",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -1333,24 +1351,6 @@
   },
   {
     "firm": "Meta",
-    "id": "meta-1685587459881453",
-    "title": "Data Engineer",
-    "location": "Menlo Park, CA",
-    "url": "https://www.metacareers.com/profile/job_details/1685587459881453",
-    "source": "meta",
-    "posted_date": null,
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-04",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Meta",
     "id": "meta-2657619158074216",
     "title": "Data Engineer, Analytics",
     "location": "Menlo Park, CA; Remote, US",
@@ -1363,7 +1363,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-16",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1492,24 +1492,6 @@
     "orig_first_seen": null,
     "first_seen": "2026-11-26",
     "is_new": false
-  },
-  {
-    "firm": "NVIDIA",
-    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2019040",
-    "title": "Product Data Operations Engineering Systems Analyst",
-    "location": "US, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2019040",
-    "source": "workday",
-    "posted_date": "2026-12-16",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-12-16",
-    "is_new": true
   },
   {
     "firm": "OpenAI",
@@ -1710,24 +1692,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Salesforce",
-    "id": "wd-salesforce-External_Career_Site-/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
-    "title": "Software Engineering SMTS - Data (Remote)",
-    "location": "California - San Francisco",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
-    "source": "workday",
-    "posted_date": "2026-12-08",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": 148500,
-    "pay_max": 246000,
-    "pay_period": "year",
-    "first_seen": "2026-10-22",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "SpaceX",
     "id": "gh-spacex-8946059002",
     "title": "Analytics Engineer (X)",
@@ -1891,24 +1855,6 @@
   },
   {
     "firm": "Visa",
-    "id": "wd-visa-Visa-/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W",
-    "title": "Associate Data Engineer",
-    "location": "US - Foster City, CA",
-    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W",
-    "source": "workday",
-    "posted_date": "2026-12-04",
-    "metro": "SF Bay Area",
-    "sector": "Fintech",
-    "pay_min": 101800,
-    "pay_max": 158100,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-09",
-    "is_new": false
-  },
-  {
-    "firm": "Visa",
     "id": "wd-visa-Visa-/job/US---Foster-City-CA/Data-Engineer_REF088064W",
     "title": "Data Engineer",
     "location": "US - Foster City, CA",
@@ -1920,10 +1866,10 @@
     "pay_min": 101800,
     "pay_max": 158100,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-16",
-    "is_new": true
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Flexport",
@@ -2154,9 +2100,9 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   }
 ]
