@@ -67,7 +67,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-17",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -85,7 +85,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-17",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -102,10 +102,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "first_seen": "2026-11-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-02",
+    "is_new": false
   },
   {
     "firm": "LPL Financial",
@@ -120,10 +120,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-17",
-    "is_new": true,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "Truist Securities",
@@ -174,10 +174,10 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "first_seen": "2026-12-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-15",
+    "is_new": false
   },
   {
     "firm": "Apple",
@@ -252,6 +252,24 @@
     "orig_first_seen": null
   },
   {
+    "firm": "Anthropic",
+    "id": "gh-anthropic-5471539008",
+    "title": "Accounting Analytics & BI Engineer",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008",
+    "source": "greenhouse",
+    "posted_date": "2026-11-04",
+    "metro": "NYC Area",
+    "sector": "Tech",
+    "pay_min": 235000,
+    "pay_max": 290000,
+    "pay_period": "year",
+    "first_seen": "2026-11-04",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Ares Management",
     "id": "wd-aresmgmt-External-/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
     "title": "Associate, Data Platform Engineering",
@@ -294,7 +312,7 @@
     "location": "McLean, VA; Richmond, VA; New York, NY; Wilmington, DE",
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
     "source": "workday",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": 179400,
@@ -318,10 +336,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "FanDuel",
@@ -399,26 +417,8 @@
     "firm": "Meta",
     "id": "meta-438521235471941",
     "title": "Data Engineer, Product Analytics",
-    "location": "Bellevue, WA; Redmond, WA; Menlo Park, CA; Burlingame, CA; Washington, DC; New York, NY",
+    "location": "Bellevue, WA; Menlo Park, CA; Burlingame, CA; Washington, DC; New York, NY",
     "url": "https://www.metacareers.com/profile/job_details/438521235471941",
-    "source": "meta",
-    "posted_date": null,
-    "metro": "NYC Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-09-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Meta",
-    "id": "meta-3713685685437806",
-    "title": "Data Engineer, Product Analytics",
-    "location": "Remote, US; Bellevue, WA; Menlo Park, CA; Seattle, WA; Washington, DC; New York, NY; San Francisco, CA; Fremont, CA",
-    "url": "https://www.metacareers.com/profile/job_details/3713685685437806",
     "source": "meta",
     "posted_date": null,
     "metro": "NYC Area",
@@ -437,6 +437,24 @@
     "title": "Data Engineer, Product Analytics",
     "location": "Sunnyvale, CA; Remote, US; Bellevue, WA; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA",
     "url": "https://www.metacareers.com/profile/job_details/1283364266159062",
+    "source": "meta",
+    "posted_date": null,
+    "metro": "NYC Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-09-30",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Meta",
+    "id": "meta-3713685685437806",
+    "title": "Data Engineer, Product Analytics",
+    "location": "Remote, US; Bellevue, WA; Menlo Park, CA; Seattle, WA; Washington, DC; New York, NY; San Francisco, CA; Fremont, CA",
+    "url": "https://www.metacareers.com/profile/job_details/3713685685437806",
     "source": "meta",
     "posted_date": null,
     "metro": "NYC Area",
@@ -558,6 +576,24 @@
     "orig_first_seen": null
   },
   {
+    "firm": "Reflection AI",
+    "id": "ashby-reflectionai-9d237af4-40fe-42e5-a43f-bb221ad2a7b5",
+    "title": "Member of Technical Staff - Pre-Training Evals Infra (Inference)",
+    "location": "New York, NY",
+    "url": "https://jobs.ashbyhq.com/reflectionai/9d237af4-40fe-42e5-a43f-bb221ad2a7b5",
+    "source": "ashby",
+    "posted_date": "2026-11-16",
+    "metro": "NYC Area",
+    "sector": "Startup",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-18",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Robert Half",
     "id": "roberthalf-02720-0013509699-usen",
     "title": "Data Engineer \u00b7 Direct hire",
@@ -606,10 +642,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-17",
-    "is_new": true,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "FIS",
@@ -624,10 +660,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-14",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-14",
+    "is_new": false
   },
   {
     "firm": "FactSet",
@@ -720,24 +756,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Oracle",
-    "id": "oracle-eeho.fa.us2.oraclecloud.com-336039",
-    "title": "Data Migration Engineer II",
-    "location": "United States",
-    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/336039",
-    "source": "oracle",
-    "posted_date": "2026-11-06",
-    "metro": "Other US",
-    "sector": "Tech",
-    "pay_min": 25,
-    "pay_max": 63,
-    "pay_period": "hour",
-    "first_seen": "2026-11-15",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Randstad",
     "id": "randstad-1389783",
     "title": "Azure SQL Database Administrator & Data Engineer \u00b7 Direct hire",
@@ -769,24 +787,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-10-30",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Robert Half",
-    "id": "roberthalf-04600-0013514110-usen",
-    "title": "Data Engineer \u00b7 Direct hire",
-    "location": "Brookfield, WI",
-    "url": "https://www.roberthalf.com/us/en/job/brookfield-wi/data-engineer/04600-0013514110-usen",
-    "source": "roberthalf",
-    "posted_date": "2026-11-12",
-    "metro": "Other US",
-    "sector": "Agency",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-05",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -968,6 +968,24 @@
     "pay_period": null,
     "first_seen": "2026-12-08",
     "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "GitLab",
+    "id": "gh-gitlab-8973357002",
+    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+    "location": "Remote, Canada; Remote, United States",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+    "source": "greenhouse",
+    "posted_date": "2026-12-18",
+    "metro": "Remote (US)",
+    "sector": "Tech",
+    "pay_min": 115200,
+    "pay_max": 194400,
+    "pay_period": "year",
+    "first_seen": "2026-12-18",
+    "is_new": true,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1800,6 +1818,24 @@
     "orig_first_seen": null
   },
   {
+    "firm": "SpaceX",
+    "id": "gh-spacex-8986955002",
+    "title": "Software Engineer, Human Data",
+    "location": "Palo Alto, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002",
+    "source": "greenhouse",
+    "posted_date": "2026-12-17",
+    "metro": "SF Bay Area",
+    "sector": "Tech",
+    "pay_min": 175000,
+    "pay_max": 225000,
+    "pay_period": "year",
+    "first_seen": "2026-12-18",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Thinking Machines",
     "id": "ashby-thinkingmachines-c09f086c-b34b-4d34-b1fb-e5672c666dd8",
     "title": "Research Engineer, Infrastructure, RL Infra / Systems",
@@ -2030,6 +2066,24 @@
     "pay_period": null,
     "first_seen": "2026-10-05",
     "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Citi",
+    "id": "citi-104741433872",
+    "title": "Data Engineer",
+    "location": "Irving, Texas, United States",
+    "url": "https://jobs.citi.com/job/irving/data-engineer/287/104741433872",
+    "source": "citi",
+    "posted_date": null,
+    "metro": "Texas",
+    "sector": "Finance",
+    "pay_min": 59200,
+    "pay_max": 82600,
+    "pay_period": "year",
+    "first_seen": "2026-12-18",
+    "is_new": true,
     "repost_count": 0,
     "orig_first_seen": null
   },
