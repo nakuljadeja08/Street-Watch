@@ -174,10 +174,46 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Freewheel_R450523",
+    "title": "Data Engineer 3 - Freewheel",
+    "location": "VA - Reston, 11951 Freedom Dr Ste 900",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Freewheel_R450523",
+    "source": "workday",
+    "posted_date": "2026-12-12",
+    "metro": "DC / Virginia",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-18",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Reston--VA---Hybrid---Freewheel_R450339",
+    "title": "Data Engineer 3 - Reston, VA - Hybrid - Freewheel",
+    "location": "VA - Reston, 11951 Freedom Dr Ste 900",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Reston--VA---Hybrid---Freewheel_R450339",
+    "source": "workday",
+    "posted_date": "2026-12-14",
+    "metro": "DC / Virginia",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-18",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apple",
@@ -340,6 +376,24 @@
     "orig_first_seen": null,
     "first_seen": "2026-09-27",
     "is_new": false
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/NY---New-York-1407-Broadway-Floor-12/Big-Data-Engineer_R450194",
+    "title": "Big Data Engineer - NYC - Freewheel",
+    "location": "NY - New York, 1407 Broadway Floor 12",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Big-Data-Engineer_R450194",
+    "source": "workday",
+    "posted_date": "2026-12-15",
+    "metro": "NYC Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-11",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "FanDuel",
@@ -648,6 +702,24 @@
     "is_new": false
   },
   {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Engineer-3---Data-Analytics---Business-Intelligence_R447179",
+    "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
+    "location": "PA - Philadelphia, 1701 John F Kennedy Blvd",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Engineer-3---Data-Analytics---Business-Intelligence_R447179",
+    "source": "workday",
+    "posted_date": "2026-12-16",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-11",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "FIS",
     "id": "wd-fis-SearchJobs-/job/IND-BNGL-FL2-3-TWR-3/Database-Engineer--SQL-DBA-_JR0311120",
     "title": "Database Engineer (SQL DBA)",
@@ -660,10 +732,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-14",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "FactSet",
@@ -751,6 +823,24 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-02",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Oracle",
+    "id": "oracle-eeho.fa.us2.oraclecloud.com-336039",
+    "title": "Data Migration Engineer II",
+    "location": "United States",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/336039",
+    "source": "oracle",
+    "posted_date": "2026-11-06",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": 25,
+    "pay_max": 63,
+    "pay_period": "hour",
+    "first_seen": "2026-11-15",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -924,16 +1014,16 @@
     "location": "US - Remote",
     "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Data-Engineering_R35362-1",
     "source": "workday",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "metro": "Remote (US)",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Allstate",
@@ -948,10 +1038,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-14",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Coinbase",
@@ -1548,6 +1638,24 @@
     "is_new": false
   },
   {
+    "firm": "NVIDIA",
+    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2019040",
+    "title": "Product Data Operations Engineering Systems Analyst",
+    "location": "US, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2019040",
+    "source": "workday",
+    "posted_date": "2026-12-15",
+    "metro": "SF Bay Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-16",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "OpenAI",
     "id": "ashby-openai-6fd4c9f4-2599-4017-aed6-de901c9b1a62",
     "title": "Data Engineer, People Innovation Labs",
@@ -1670,6 +1778,24 @@
     "pay_period": null,
     "first_seen": "2026-11-16",
     "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Plaid",
+    "id": "ashby-plaid-fe58a130-5893-48fe-9557-663e0753f6a7",
+    "title": "Data Engineer",
+    "location": "San Francisco HQ",
+    "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7",
+    "source": "ashby",
+    "posted_date": "2026-10-30",
+    "metro": "SF Bay Area",
+    "sector": "Fintech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-18",
+    "is_new": true,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1938,10 +2064,10 @@
     "pay_min": 101800,
     "pay_max": 158100,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Flexport",
@@ -2190,9 +2316,9 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   }
 ]
