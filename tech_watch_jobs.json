@@ -102,10 +102,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "first_seen": "2026-11-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-02",
+    "is_new": false
   },
   {
     "firm": "LPL Financial",
@@ -120,10 +120,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "Truist Securities",
@@ -150,7 +150,7 @@
     "location": "Chicago, IL",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Cloud-Data-Platform-Engineer_R158514-1",
     "source": "workday",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "metro": "Chicago",
     "sector": "Finance",
     "pay_min": null,
@@ -282,10 +282,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Ares Management",
@@ -300,10 +300,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "BlackRock",
@@ -330,7 +330,7 @@
     "location": "McLean, VA; Richmond, VA; New York, NY; Wilmington, DE",
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
     "source": "workday",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": 179400,
@@ -348,16 +348,16 @@
     "location": "New York, NY",
     "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Data-Engineer_R-00280",
     "source": "workday",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-18",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "FanDuel",
@@ -607,7 +607,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-18",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -678,10 +678,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-18",
-    "is_new": true,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-18",
+    "is_new": false
   },
   {
     "firm": "FIS",
@@ -751,6 +751,42 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-07",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "HPE",
+    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
+    "title": "Business Systems & Data Engineer",
+    "location": "Chippewa Falls, Wisconsin, United States of America",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
+    "source": "phenom",
+    "posted_date": "2026-11-17",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-18",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "JPMorgan Chase",
+    "id": "oracle-jpmc.fa.oraclecloud.com-210797597",
+    "title": "Software Engineer II - Java/Kafka/Cloud",
+    "location": "Tampa, FL, United States",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797597",
+    "source": "oracle",
+    "posted_date": "2026-11-17",
+    "metro": "Other US",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-03",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -960,7 +996,7 @@
     "location": "US - Remote",
     "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Data-Engineering_R35362-1",
     "source": "workday",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "metro": "Remote (US)",
     "sector": "Finance",
     "pay_min": null,
@@ -1021,7 +1057,7 @@
     "pay_max": 194400,
     "pay_period": "year",
     "first_seen": "2026-12-18",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1111,24 +1147,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Thumbtack",
-    "id": "ashby-thumbtack-f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
-    "title": "Full-Stack Engineer, AI Platform",
-    "location": "Remote, United States",
-    "url": "https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
-    "source": "ashby",
-    "posted_date": "2026-12-03",
-    "metro": "Remote (US)",
-    "sector": "Tech",
-    "pay_min": 151300,
-    "pay_max": 229900,
-    "pay_period": "year",
-    "first_seen": "2026-12-04",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -1297,21 +1315,21 @@
   },
   {
     "firm": "Benchling",
-    "id": "ashby-benchling-c97e5668-29ee-4810-b7cc-35331ac123f5",
-    "title": "Data Engineer",
+    "id": "ashby-benchling-d82e6d15-38c5-401c-b5fb-62eee2567005",
+    "title": "Software Engineer, Data Platform",
     "location": "San Francisco, CA",
-    "url": "https://jobs.ashbyhq.com/benchling/c97e5668-29ee-4810-b7cc-35331ac123f5",
+    "url": "https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
     "source": "ashby",
-    "posted_date": "2026-11-18",
+    "posted_date": "2026-12-18",
     "metro": "SF Bay Area",
     "sector": "Tech",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-18",
-    "is_new": false,
-    "repost_count": 1,
-    "orig_first_seen": "2026-09-27"
+    "first_seen": "2026-12-19",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Cadence",
@@ -1326,10 +1344,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Discord",
@@ -1380,10 +1398,10 @@
     "pay_min": 94300,
     "pay_max": 145250,
     "pay_period": "year",
-    "first_seen": "2026-12-18",
-    "is_new": true,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-18",
+    "is_new": false
   },
   {
     "firm": "Harvey",
@@ -1416,10 +1434,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-17",
+    "is_new": false
   },
   {
     "firm": "Mercor",
@@ -1639,24 +1657,6 @@
   },
   {
     "firm": "OpenAI",
-    "id": "ashby-openai-a5dd77a2-9ab1-4165-98aa-c7bb0260985b",
-    "title": "Software Engineer, CI/CD & ML Infrastructure",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/openai/a5dd77a2-9ab1-4165-98aa-c7bb0260985b",
-    "source": "ashby",
-    "posted_date": "2026-10-19",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "OpenAI",
     "id": "ashby-openai-cc51d660-e03a-498f-bd45-44525ba3dffa",
     "title": "Software Engineer, Safety Data Flywheel",
     "location": "San Francisco",
@@ -1759,7 +1759,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-18",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1777,24 +1777,6 @@
     "pay_max": 245500,
     "pay_period": "year",
     "first_seen": "2026-11-15",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Prime Intellect",
-    "id": "ashby-primeintellect-07f6f7bc-5f5b-4565-8897-9876763198dd",
-    "title": "Research Engineer - RL Infrastructure",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/PrimeIntellect/07f6f7bc-5f5b-4565-8897-9876763198dd",
-    "source": "ashby",
-    "posted_date": "2026-10-19",
-    "metro": "SF Bay Area",
-    "sector": "Startup",
-    "pay_min": 150000,
-    "pay_max": 350000,
-    "pay_period": "year",
-    "first_seen": "2026-11-02",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -1921,7 +1903,7 @@
     "pay_max": 225000,
     "pay_period": "year",
     "first_seen": "2026-12-18",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -2028,10 +2010,10 @@
     "pay_min": 101800,
     "pay_max": 158100,
     "pay_period": "year",
-    "first_seen": "2026-12-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-16",
+    "is_new": false
   },
   {
     "firm": "Flexport",
@@ -2130,16 +2112,16 @@
     "location": "Austin, TX, US",
     "url": "https://aristocrat.wd3.myworkdayjobs.com/AristocratExternalCareersSite/job/Austin-TX-US/Data-Engineer_R0022072",
     "source": "workday",
-    "posted_date": "2026-11-13",
+    "posted_date": "2026-11-18",
     "metro": "Texas",
     "sector": "Gaming",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Blue Signal",
@@ -2173,7 +2155,7 @@
     "pay_max": 82600,
     "pay_period": "year",
     "first_seen": "2026-12-18",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -2196,6 +2178,24 @@
     "orig_first_seen": "2026-10-19"
   },
   {
+    "firm": "Goldman Sachs",
+    "id": "gs-184738_GS_MID_CAREER",
+    "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:",
+    "location": "Dallas, TX, United States",
+    "url": "https://higher.gs.com/roles/184738",
+    "source": "goldman",
+    "posted_date": null,
+    "metro": "Texas",
+    "sector": "Finance",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-19",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Macquarie Group",
     "id": "pageup-recruitment.macquarie.com-24612",
     "title": "Data Platform Engineer",
@@ -2212,24 +2212,6 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "Marathon Petroleum",
-    "id": "wd-mpc-MPCCareers-/job/San-Antonio-TX/Data-Operations-Engineer_00023365",
-    "title": "Data Operations Engineer",
-    "location": "San Antonio TX; San Antonio, Texas",
-    "url": "https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/San-Antonio-TX/Data-Operations-Engineer_00023365",
-    "source": "workday",
-    "posted_date": "2026-12-02",
-    "metro": "Texas",
-    "sector": "Energy",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-10-15",
-    "is_new": false
   },
   {
     "firm": "PlayStation",
