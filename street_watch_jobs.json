@@ -283,10 +283,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-23",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -300,10 +300,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-23",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -317,10 +317,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "IMC Trading",
@@ -487,10 +487,10 @@
     "pay_min": 35360,
     "pay_max": 90000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-18",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Oliver Wyman",
@@ -522,23 +522,6 @@
     "pay_max": 130000,
     "pay_period": "year",
     "first_seen": "2026-12-10",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Piper Sandler",
-    "id": "wd-pipersandler-Piper_Sandler_Careers-/job/Chicago-IL/Investment-Banking-Associate---Services---Industrials_R-100808",
-    "title": "Investment Banking Associate - Services & Industrials",
-    "location": "Chicago, IL",
-    "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Investment-Banking-Associate---Services---Industrials_R-100808",
-    "source": "workday",
-    "posted_date": "2026-11-20",
-    "metro": "Chicago",
-    "pay_min": 135000,
-    "pay_max": 225000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -664,23 +647,6 @@
   },
   {
     "firm": "William Blair",
-    "id": "gh-williamblair-5302454007",
-    "title": "Investment Banking Analyst - Tech-Enabled Services (Experienced/Lateral)",
-    "location": "Atlanta, Georgia; Chicago, Illinois, United States",
-    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5302454007",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "Chicago",
-    "pay_min": 115000,
-    "pay_max": 125000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "William Blair",
     "id": "gh-williamblair-5251812007",
     "title": "Investment Banking Associate - Supply Chain & Commercial Services (SCCS)",
     "location": "Charlotte, North Carolina; Chicago, Illinois, United States",
@@ -725,10 +691,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-03",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apollo Global Management",
@@ -742,10 +708,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Aston Carter",
@@ -878,10 +844,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -895,10 +861,10 @@
     "pay_min": 175000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "JPMorgan Chase",
@@ -952,23 +918,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Macquarie Group",
-    "id": "pageup-recruitment.macquarie.com-23874",
-    "title": "Analyst/Associate, Consumer, Gaming and Leisure M&A/Advisory",
-    "location": "Los Angeles Office",
-    "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=23874",
-    "source": "pageup",
-    "posted_date": "2026-11-20",
-    "metro": "Los Angeles",
-    "pay_min": 110000,
-    "pay_max": 200000,
-    "pay_period": "year",
-    "first_seen": "2026-11-16",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Morgan Stanley",
     "id": "wd-ms-External-/job/Pasadena-California-United-States-of-America/Wealth-Management-Associate_JR047450",
     "title": "Wealth Management Associate",
@@ -1014,10 +963,10 @@
     "pay_min": 135000,
     "pay_max": 150000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PIMCO",
@@ -1031,10 +980,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-24",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PIMCO",
@@ -1048,10 +997,10 @@
     "pay_min": 87000,
     "pay_max": 93000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PIMCO",
@@ -1086,6 +1035,23 @@
     "orig_first_seen": null,
     "first_seen": "2026-12-03",
     "is_new": false
+  },
+  {
+    "firm": "RBC Capital Markets",
+    "id": "phenom-jobs.rbc.com-RBCAA0088R0000174680EXTERNALENCA",
+    "title": "Branch Service Manager/Registered Client Associate",
+    "location": "Los Angeles, California, United States of America",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/1901-AVENUE-OF-THE-STARSLOS-ANGELES/Client-Associate-Registered-Client-Associate_R-0000174680",
+    "source": "phenom",
+    "posted_date": "2026-12-09",
+    "metro": "Los Angeles",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-10",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Robert Half",
@@ -1201,10 +1167,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-11",
-    "is_new": false,
     "repost_count": 1,
-    "orig_first_seen": "2026-10-27"
+    "orig_first_seen": "2026-10-27",
+    "first_seen": "2026-12-11",
+    "is_new": false
   },
   {
     "firm": "AllianceBernstein",
@@ -1218,10 +1184,10 @@
     "pay_min": 140000,
     "pay_max": 170000,
     "pay_period": "year",
-    "first_seen": "2026-12-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "AllianceBernstein",
@@ -1252,10 +1218,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apollo Global Management",
@@ -1269,27 +1235,10 @@
     "pay_min": 175000,
     "pay_max": 200000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-02",
-    "is_new": false
-  },
-  {
-    "firm": "Apollo Global Management",
-    "id": "wd-athene-Apollo_Careers-/job/New-York-New-York/Associate--Corporate-Credit-Underwriting_R254935",
-    "title": "Associate, Corporate Direct Lending Underwriting",
-    "location": "New York, New York",
-    "url": "https://athene.wd5.myworkdayjobs.com/Apollo_Careers/job/New-York-New-York/Associate--Corporate-Credit-Underwriting_R254935",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-12-16",
-    "is_new": false
+    "orig_first_seen": null
   },
   {
     "firm": "Apollo Global Management",
@@ -1303,10 +1252,10 @@
     "pay_min": 120000,
     "pay_max": 160000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-25",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apollo Global Management",
@@ -1320,10 +1269,10 @@
     "pay_min": 110000,
     "pay_max": 135000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apollo Global Management",
@@ -1337,10 +1286,10 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Ares Management",
@@ -1412,23 +1361,6 @@
   },
   {
     "firm": "Ares Management",
-    "id": "wd-aresmgmt-External-/job/New-York-NY/Analyst--Marketing--Ares-Wealth-Management-Solutions_R8494",
-    "title": "Associate, Channel Marketing, Ares Wealth Management Solutions",
-    "location": "New York, NY",
-    "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Analyst--Marketing--Ares-Wealth-Management-Solutions_R8494",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 80000,
-    "pay_max": 120000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-12-02",
-    "is_new": false
-  },
-  {
-    "firm": "Ares Management",
     "id": "wd-aresmgmt-External-/job/New-York-NY/Associate--Operational-Excellence_R8160",
     "title": "Associate, Investment Operations",
     "location": "New York, NY",
@@ -1439,26 +1371,9 @@
     "pay_min": 100000,
     "pay_max": 120000,
     "pay_period": "year",
-    "first_seen": "2026-09-15",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Ares Management",
-    "id": "wd-aresmgmt-External-/job/New-York-NY/Senior-Associate--Operational-Strategy_R7938",
-    "title": "Associate, Operational Strategy",
-    "location": "New York, NY",
-    "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Senior-Associate--Operational-Strategy_R7938",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
     "repost_count": 0,
     "orig_first_seen": null,
-    "first_seen": "2026-12-12",
+    "first_seen": "2026-09-15",
     "is_new": false
   },
   {
@@ -1511,23 +1426,6 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "Berkeley Research Group",
-    "id": "wd-thinkbrg-BRG_External_Career_Site-/job/New-York-NY/Consultant--Forensic-Accountant_JR101038",
-    "title": "Consultant, Forensic Accountant",
-    "location": "New York, NY",
-    "url": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Consultant--Forensic-Accountant_JR101038",
-    "source": "workday",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 100000,
-    "pay_max": 140000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-21",
-    "is_new": false
   },
   {
     "firm": "BlackRock",
@@ -1786,23 +1684,6 @@
   },
   {
     "firm": "Blackstone",
-    "id": "wd-blackstone-Blackstone_Careers-/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566",
-    "title": "BXMA - Business & Financial Evaluation - Analyst",
-    "location": "New York",
-    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 110000,
-    "pay_max": 125000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-19",
-    "is_new": false
-  },
-  {
-    "firm": "Blackstone",
     "id": "wd-blackstone-Blackstone_Careers-/job/New-York/BXMA--Quantitative-Strategy--Analyst_41729",
     "title": "BXMA- Quantitative Strategy, Associate",
     "location": "New York",
@@ -1816,40 +1697,6 @@
     "repost_count": 0,
     "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
-  },
-  {
-    "firm": "Blackstone",
-    "id": "wd-blackstone-Blackstone_Careers-/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246",
-    "title": "Blackstone Charitable Foundation, Analyst",
-    "location": "New York",
-    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 85000,
-    "pay_max": 115000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-12",
-    "is_new": false
-  },
-  {
-    "firm": "Blackstone",
-    "id": "wd-blackstone-Blackstone_Careers-/job/New-York/Blackstone-Credit---Insurance---Insurance-Acquisition---Partnerships--Associate_46157",
-    "title": "Blackstone Credit & Insurance - Insurance Acquisition & Partnerships, Associate",
-    "location": "New York",
-    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Credit---Insurance---Insurance-Acquisition---Partnerships--Associate_46157",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 125000,
-    "pay_max": 160000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-10-28",
     "is_new": false
   },
   {
@@ -1871,40 +1718,6 @@
   },
   {
     "firm": "Blackstone",
-    "id": "wd-blackstone-Blackstone_Careers-/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3",
-    "title": "Credit Secondaries Analyst - Strategic Partners",
-    "location": "New York",
-    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 100000,
-    "pay_max": 140000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-12",
-    "is_new": false
-  },
-  {
-    "firm": "Blackstone",
-    "id": "wd-blackstone-Blackstone_Careers-/job/New-York/Desktop-Support---Executive-Support--Associate---Enterprise-Technology_45493",
-    "title": "Desktop Support, Associate - Executive Technology Support",
-    "location": "New York",
-    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Desktop-Support---Executive-Support--Associate---Enterprise-Technology_45493",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-10-17",
-    "is_new": false
-  },
-  {
-    "firm": "Blackstone",
     "id": "wd-blackstone-Blackstone_Careers-/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823",
     "title": "Event Planner, Analyst - Corporate Affairs",
     "location": "New York",
@@ -1918,23 +1731,6 @@
     "repost_count": 0,
     "orig_first_seen": null,
     "first_seen": "2026-12-16",
-    "is_new": false
-  },
-  {
-    "firm": "Blackstone",
-    "id": "wd-blackstone-Blackstone_Careers-/job/New-York/Finance---Investment-Operations---PE-Retail---Associate_45789",
-    "title": "Finance - Investment Operations - Perpetuals - Associate",
-    "location": "New York",
-    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Finance---Investment-Operations---PE-Retail---Associate_45789",
-    "source": "workday",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 110000,
-    "pay_max": 150000,
-    "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-10-05",
     "is_new": false
   },
   {
@@ -2000,10 +1796,10 @@
     "pay_min": 105000,
     "pay_max": 150000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Brookfield Asset Management",
@@ -2017,10 +1813,10 @@
     "pay_min": 140000,
     "pay_max": 180000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Brookfield Asset Management",
@@ -2038,57 +1834,6 @@
     "orig_first_seen": null,
     "first_seen": "2026-11-03",
     "is_new": false
-  },
-  {
-    "firm": "CAIS",
-    "id": "gh-cais-8946895002",
-    "title": "Events Associate",
-    "location": "New York, New York",
-    "url": "https://job-boards.greenhouse.io/cais/jobs/8946895002",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 93000,
-    "pay_max": 140000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "CAIS",
-    "id": "gh-cais-8946913002",
-    "title": "Marketing Data Analyst",
-    "location": "New York, New York",
-    "url": "https://job-boards.greenhouse.io/cais/jobs/8946913002",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 90000,
-    "pay_max": 136000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "CAIS",
-    "id": "gh-cais-8946903002",
-    "title": "Video Production Associate",
-    "location": "New York, New York",
-    "url": "https://job-boards.greenhouse.io/cais/jobs/8946903002",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 96000,
-    "pay_max": 144000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
   },
   {
     "firm": "Cantor Fitzgerald",
@@ -2119,10 +1864,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Chime",
@@ -2483,23 +2228,6 @@
   },
   {
     "firm": "Citi",
-    "id": "citi-103150135952",
-    "title": "Risk Appetite & Limits 1st LOD Lead Analyst",
-    "location": "New York, New York, United States",
-    "url": "https://jobs.citi.com/job/new-york/risk-appetite-and-limits-1st-lod-lead-analyst/287/103150135952",
-    "source": "citi",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 182333,
-    "pay_max": 182333,
-    "pay_period": "year",
-    "first_seen": "2026-11-11",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Citi",
     "id": "citi-103490844848",
     "title": "SEM Analyst, Paid Search Activation",
     "location": "New York, New York, United States",
@@ -2528,23 +2256,6 @@
     "pay_max": 77360,
     "pay_period": "year",
     "first_seen": "2026-12-15",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Citi",
-    "id": "citi-103103288096",
-    "title": "Spread Products Banking Associate",
-    "location": "New York, New York, United States",
-    "url": "https://jobs.citi.com/job/new-york/spread-products-banking-associate/287/103103288096",
-    "source": "citi",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 160000,
-    "pay_max": 175000,
-    "pay_period": "year",
-    "first_seen": "2026-11-10",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -2663,27 +2374,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
+    "repost_count": 0,
+    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "EQT",
-    "id": "gh-eqtpartners-5042648101",
-    "title": "Credit Associate",
-    "location": "New York- 3rd Ave",
-    "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/5042648101",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 130000,
-    "pay_max": 150000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
+    "is_new": false
   },
   {
     "firm": "Est\u00e9e Lauder",
@@ -2749,23 +2443,6 @@
     "pay_max": 160000,
     "pay_period": "year",
     "first_seen": "2026-11-24",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Evercore",
-    "id": "oleeo-evercore-3525",
-    "title": "Associate \u2013 Human Capital Group, Performance Reviews & People Analytics",
-    "location": "New York",
-    "url": "https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/3525-Associate-Human-Capital-Group-Performance-Reviews-People-Analytics/en-GB",
-    "source": "oleeo",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 95000,
-    "pay_max": 110000,
-    "pay_period": "year",
-    "first_seen": "2026-11-20",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -3792,23 +3469,6 @@
   },
   {
     "firm": "Goldman Sachs",
-    "id": "gs-185327_GS_MID_CAREER",
-    "title": "Goldman Sachs Asset & Wealth Management - Real Estate Portfolio Strategy - Associate \u2013 New York",
-    "location": "New York, NY, United States",
-    "url": "https://higher.gs.com/roles/185327",
-    "source": "goldman",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 100000,
-    "pay_max": 160000,
-    "pay_period": "year",
-    "first_seen": "2026-09-24",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Goldman Sachs",
     "id": "gs-188089_GS_MID_CAREER",
     "title": "Investment Banking Associate | Consumer Retail",
     "location": "New York, NY, United States",
@@ -4142,10 +3802,10 @@
     "pay_min": 85000,
     "pay_max": 105000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-30",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -4159,10 +3819,10 @@
     "pay_min": 200000,
     "pay_max": 225000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -4176,27 +3836,10 @@
     "pay_min": 120000,
     "pay_max": 130000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-15",
-    "is_new": false
-  },
-  {
-    "firm": "Houlihan Lokey",
-    "id": "wd-hl-Lateral-/job/New-York-NY-USA/Investment-Banking-Analyst---Industrials_R3765",
-    "title": "Investment Banking Analyst | Industrials",
-    "location": "New York, NY, USA",
-    "url": "https://hl.wd1.myworkdayjobs.com/Lateral/job/New-York-NY-USA/Investment-Banking-Analyst---Industrials_R3765",
-    "source": "workday",
-    "posted_date": "2026-11-26",
-    "metro": "NY + Jersey City",
-    "pay_min": 120000,
-    "pay_max": 120000,
-    "pay_period": "year",
+    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-09",
-    "is_new": false
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -4210,10 +3853,10 @@
     "pay_min": 175000,
     "pay_max": 200000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Houlihan Lokey",
@@ -4227,10 +3870,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "ING",
@@ -4466,23 +4109,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-09-22",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "JPMorgan Chase",
-    "id": "oracle-jpmc.fa.oraclecloud.com-210812854",
-    "title": "Associate- Business Administration-Brooklyn, NY",
-    "location": "Brooklyn, NY, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812854",
-    "source": "oracle",
-    "posted_date": "2026-12-18",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-12-02",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -5440,23 +5066,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Lincoln International",
-    "id": "gh-lincolninternational-8405758",
-    "title": "Experienced Analyst, Healthcare M&A",
-    "location": "New York, NY",
-    "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8405758",
-    "source": "greenhouse",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": 120000,
-    "pay_max": 130000,
-    "pay_period": "year",
-    "first_seen": "2026-11-06",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "MUFG",
     "id": "wd-mufgub-MUFG-Careers-/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1",
     "title": ".NET Developer, Analyst",
@@ -5468,10 +5077,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-19",
+    "is_new": false
   },
   {
     "firm": "MUFG",
@@ -5577,23 +5186,6 @@
   },
   {
     "firm": "Michael Page",
-    "id": "michaelpage-jn-112026-7150508",
-    "title": "Operations Associate \u00b7 Direct hire",
-    "location": "New York, New York",
-    "url": "https://www.michaelpage.com/job-detail/operations-associate/ref/jn-112026-7150508",
-    "source": "michaelpage",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 90000,
-    "pay_max": 110000,
-    "pay_period": "year",
-    "first_seen": "2026-12-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Michael Page",
     "id": "michaelpage-jn-122026-7161341",
     "title": "Process and Operations Analyst \u00b7 Contract",
     "location": "Manhattan, New York",
@@ -5605,40 +5197,6 @@
     "pay_max": 70,
     "pay_period": "hour",
     "first_seen": "2026-12-08",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Michael Page",
-    "id": "michaelpage-jn-122026-7165338",
-    "title": "Regulatory Reporting Associate \u00b7 Contract",
-    "location": "Manhattan, New York",
-    "url": "https://www.michaelpage.com/job-detail/regulatory-reporting-associate/ref/jn-122026-7165338",
-    "source": "michaelpage",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 40,
-    "pay_max": 53,
-    "pay_period": "hour",
-    "first_seen": "2026-12-15",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Michael Page",
-    "id": "michaelpage-jn-102026-7138113",
-    "title": "Regulatory Reporting Associate \u00b7 Contract",
-    "location": "New York, New York",
-    "url": "https://www.michaelpage.com/job-detail/regulatory-reporting-associate/ref/jn-102026-7138113",
-    "source": "michaelpage",
-    "posted_date": null,
-    "metro": "NY + Jersey City",
-    "pay_min": 65,
-    "pay_max": 70,
-    "pay_period": "hour",
-    "first_seen": "2026-11-02",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -5696,6 +5254,23 @@
   },
   {
     "firm": "Mizuho",
+    "id": "wd-mizuho-mizuhoamericas-/job/NYC-1285/Energy--Oil---Gas--Credit-Analyst_R7609-2",
+    "title": "Energy (Oil & Gas) Credit Analyst",
+    "location": "NYC (1285)",
+    "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/Energy--Oil---Gas--Credit-Analyst_R7609-2",
+    "source": "workday",
+    "posted_date": "2026-12-11",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-12",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Mizuho",
     "id": "wd-mizuho-mizuhoamericas-/job/New-York-NY-1271-AOA6th-Ave/FP-A-Business-Intelligence-Associate_R7622-1",
     "title": "FP&A Business Intelligence Associate",
     "location": "New York, NY (1271 AOA/6th Ave)",
@@ -5706,10 +5281,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-18",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -5723,10 +5298,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mizuho",
@@ -5740,10 +5315,10 @@
     "pay_min": 110000,
     "pay_max": 130000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Moelis & Company",
@@ -5820,15 +5395,32 @@
     "location": "Purchase, New York, United States of America",
     "url": "https://ms.wd5.myworkdayjobs.com/External/job/Purchase-New-York-United-States-of-America/Client-Service-Associate_JR032231",
     "source": "workday",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-14",
     "metro": "NY + Jersey City",
     "pay_min": 58000,
     "pay_max": 115000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-25",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Morgan Stanley",
+    "id": "wd-ms-External-/job/1-New-York-Plaza/Executive-Services-Specialist--Associate_PT-JR047622-1",
+    "title": "Executive Services Specialist, Associate",
+    "location": "1 New York Plaza",
+    "url": "https://ms.wd5.myworkdayjobs.com/External/job/1-New-York-Plaza/Executive-Services-Specialist--Associate_PT-JR047622-1",
+    "source": "workday",
+    "posted_date": "2026-12-20",
+    "metro": "NY + Jersey City",
+    "pay_min": 70000,
+    "pay_max": 105000,
+    "pay_period": "year",
+    "first_seen": "2026-12-21",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Morgan Stanley",
@@ -5842,10 +5434,10 @@
     "pay_min": 150000,
     "pay_max": 200000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Morgan Stanley",
@@ -5859,10 +5451,44 @@
     "pay_min": 110000,
     "pay_max": 150000,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Morgan Stanley",
+    "id": "wd-ms-External-/job/New-York-New-York-United-States-of-America/MSIM---Asset-Backed-Finance---Investment-Analyst-Associate_PT-JR047963",
+    "title": "MSIM \u2014 Asset-Backed Finance \u2014 Investment Analyst/Associate",
+    "location": "New York, New York, United States of America",
+    "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/MSIM---Asset-Backed-Finance---Investment-Analyst-Associate_PT-JR047963",
+    "source": "workday",
+    "posted_date": "2026-12-18",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-21",
+    "is_new": true,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Morgan Stanley",
+    "id": "wd-ms-External-/job/New-York-New-York-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR047078-1",
+    "title": "Private Wealth Management Registered Client Service Associate",
+    "location": "New York, New York, United States of America",
+    "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR047078-1",
+    "source": "workday",
+    "posted_date": "2026-12-18",
+    "metro": "NY + Jersey City",
+    "pay_min": 34320,
+    "pay_max": 90000,
+    "pay_period": "year",
+    "first_seen": "2026-12-21",
+    "is_new": true,
+    "repost_count": 1,
+    "orig_first_seen": "2026-10-07"
   },
   {
     "firm": "Morgan Stanley",
@@ -5876,10 +5502,10 @@
     "pay_min": 35360,
     "pay_max": 90000,
     "pay_period": "year",
-    "repost_count": 2,
-    "orig_first_seen": "2026-10-22",
     "first_seen": "2026-12-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 2,
+    "orig_first_seen": "2026-10-22"
   },
   {
     "firm": "Morgan Stanley",
@@ -5890,13 +5516,13 @@
     "source": "workday",
     "posted_date": "2026-12-14",
     "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
+    "pay_min": 55000,
+    "pay_max": 95000,
+    "pay_period": "year",
     "first_seen": "2026-10-30",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Neuberger Berman",
@@ -5910,10 +5536,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-19",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-19",
+    "is_new": false
   },
   {
     "firm": "Neuberger Berman",
@@ -5927,10 +5553,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-12-16",
-    "is_new": false,
     "repost_count": 1,
-    "orig_first_seen": "2026-09-15"
+    "orig_first_seen": "2026-09-15",
+    "first_seen": "2026-12-16",
+    "is_new": false
   },
   {
     "firm": "Neuberger Berman",
@@ -5951,23 +5577,6 @@
   },
   {
     "firm": "Neuberger Berman",
-    "id": "wd-nb-NBCareers-/job/New-York-NY/Client-Service-Journey-Owner_R0011939-1",
-    "title": "Private Wealth Management Analyst - Platforms & Experience",
-    "location": "New York, NY",
-    "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/New-York-NY/Client-Service-Journey-Owner_R0011939-1",
-    "source": "workday",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-15",
-    "is_new": false
-  },
-  {
-    "firm": "Neuberger Berman",
     "id": "wd-nb-NBCareers-/job/New-York-NY/RIA-Client-Associate_R0012907",
     "title": "RIA Client Associate",
     "location": "New York, NY",
@@ -5978,10 +5587,10 @@
     "pay_min": 80000,
     "pay_max": 100000,
     "pay_period": "year",
-    "first_seen": "2026-12-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-16",
+    "is_new": false
   },
   {
     "firm": "Neuberger Berman",
@@ -5995,10 +5604,10 @@
     "pay_min": 80000,
     "pay_max": 100000,
     "pay_period": "year",
-    "first_seen": "2026-09-30",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-30",
+    "is_new": false
   },
   {
     "firm": "Neuberger Berman",
@@ -6393,6 +6002,23 @@
   },
   {
     "firm": "RBC Capital Markets",
+    "id": "phenom-jobs.rbc.com-RBCAA0088R0000186969EXTERNALENCA",
+    "title": "Analyst, Trade Support",
+    "location": "New York, New York, United States of America",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/New-York-New-York-United-States-of-America/Analyst--Trade-Support_R-0000186969-1",
+    "source": "phenom",
+    "posted_date": "2026-12-17",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-09-18",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "RBC Capital Markets",
     "id": "phenom-jobs.rbc.com-RBCAA0088R0000193148EXTERNALENCA",
     "title": "Analyst, US Group Risk Management Rotational Program 2027",
     "location": "New York, New York, United States of America",
@@ -6472,23 +6098,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-11-23",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Ramp",
-    "id": "ashby-ramp-b18f851e-8784-452f-9eb1-43b57e8c2871",
-    "title": "Associate, GTM Operations",
-    "location": "New York, NY (HQ)",
-    "url": "https://jobs.ashbyhq.com/ramp/b18f851e-8784-452f-9eb1-43b57e8c2871",
-    "source": "ashby",
-    "posted_date": "2026-11-20",
-    "metro": "NY + Jersey City",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-21",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -7226,6 +6835,23 @@
   },
   {
     "firm": "Truist Securities",
+    "id": "phenom-careers.truist.com-TBJTBFUSR0121977EXTERNALENUS",
+    "title": "Securitized Products Originations Analyst I",
+    "location": "New York, New York, USA",
+    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Securitized-Products-Originations-Analyst-I_R0121977",
+    "source": "phenom",
+    "posted_date": "2026-11-23",
+    "metro": "NY + Jersey City",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-19",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Truist Securities",
     "id": "phenom-careers.truist.com-TBJTBFUSR0120874EXTERNALENUS",
     "title": "Treasury Sales Consultant - Middle Market",
     "location": "New York, New York, USA",
@@ -7593,10 +7219,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "PJT Partners",
@@ -7828,9 +7454,9 @@
     "source": "workday",
     "posted_date": "2026-12-14",
     "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 154000,
+    "pay_max": 247000,
+    "pay_period": "year",
     "repost_count": 0,
     "orig_first_seen": null,
     "first_seen": "2026-12-15",
@@ -7879,9 +7505,9 @@
     "source": "workday",
     "posted_date": "2026-12-17",
     "metro": "SF / Bay Area",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
+    "pay_min": 110000,
+    "pay_max": 171000,
+    "pay_period": "year",
     "repost_count": 0,
     "orig_first_seen": null,
     "first_seen": "2026-12-17",
