@@ -102,10 +102,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "first_seen": "2026-11-02",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-02",
+    "is_new": false
   },
   {
     "firm": "LPL Financial",
@@ -138,10 +138,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "Comcast",
@@ -666,6 +666,24 @@
     "orig_first_seen": null
   },
   {
+    "firm": "HPE",
+    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
+    "title": "Business Systems & Data Engineer",
+    "location": "Chippewa Falls, Wisconsin, United States of America",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
+    "source": "phenom",
+    "posted_date": "2026-11-17",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-18",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "JPMorgan Chase",
     "id": "oracle-jpmc.fa.oraclecloud.com-210797597",
     "title": "Software Engineer II - Java/Kafka/Cloud",
@@ -679,24 +697,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-03",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "Oracle",
-    "id": "oracle-eeho.fa.us2.oraclecloud.com-336039",
-    "title": "Data Migration Engineer II",
-    "location": "United States",
-    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/336039",
-    "source": "oracle",
-    "posted_date": "2026-11-06",
-    "metro": "Other US",
-    "sector": "Tech",
-    "pay_min": 25,
-    "pay_max": 63,
-    "pay_period": "hour",
-    "first_seen": "2026-11-15",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -858,10 +858,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-05",
+    "is_new": false
   },
   {
     "firm": "Allstate",
@@ -1236,10 +1236,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-17",
+    "is_new": false
   },
   {
     "firm": "Mercor",
@@ -1812,10 +1812,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-09",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-09",
+    "is_new": false
   },
   {
     "firm": "Visa",
@@ -1830,10 +1830,10 @@
     "pay_min": 101800,
     "pay_max": 158100,
     "pay_period": "year",
-    "first_seen": "2026-12-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-16",
+    "is_new": false
   },
   {
     "firm": "Flexport",
