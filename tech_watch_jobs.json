@@ -1,23 +1,5 @@
 [
   {
-    "firm": "Equifax",
-    "id": "wd-equifax-External-/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
-    "title": "Software Engineer (Java and Big Data)",
-    "location": "USA - Georgia - Alpharetta - 30005",
-    "url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
-    "source": "workday",
-    "posted_date": "2026-11-20",
-    "metro": "Atlanta",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-10-22",
-    "is_new": false
-  },
-  {
     "firm": "Motion Recruitment",
     "id": "motion-895566",
     "title": "Data Engineer - Boston, MA \u00b7 Direct hire",
@@ -49,7 +31,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-21",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -120,10 +102,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "LPL Financial",
@@ -150,16 +132,16 @@
     "location": "Chicago, IL",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Cloud-Data-Platform-Engineer_R158514-1",
     "source": "workday",
-    "posted_date": "2026-11-19",
+    "posted_date": "2026-11-21",
     "metro": "Chicago",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-09-27",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Comcast",
@@ -174,10 +156,10 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apple",
@@ -294,11 +276,29 @@
     "location": "McLean, VA; Richmond, VA; New York, NY; Wilmington, DE",
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
     "source": "workday",
-    "posted_date": "2026-11-20",
+    "posted_date": "2026-11-21",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": 179400,
     "pay_max": 245600,
+    "pay_period": "year",
+    "first_seen": "2026-11-12",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "FanDuel",
+    "id": "gh-fanduel-8368191",
+    "title": "Analytics Engineer",
+    "location": "New York City",
+    "url": "https://www.fanduel.careers/open-positions?gh_jid=8368191",
+    "source": "greenhouse",
+    "posted_date": "2026-11-12",
+    "metro": "NYC Area",
+    "sector": "Tech",
+    "pay_min": 116000,
+    "pay_max": 145000,
     "pay_period": "year",
     "first_seen": "2026-11-12",
     "is_new": false,
@@ -319,24 +319,6 @@
     "pay_max": 122000,
     "pay_period": "year",
     "first_seen": "2026-11-13",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "FanDuel",
-    "id": "gh-fanduel-8368191",
-    "title": "Analytics Engineer",
-    "location": "New York City",
-    "url": "https://www.fanduel.careers/open-positions?gh_jid=8368191",
-    "source": "greenhouse",
-    "posted_date": "2026-11-12",
-    "metro": "NYC Area",
-    "sector": "Tech",
-    "pay_min": 116000,
-    "pay_max": 145000,
-    "pay_period": "year",
-    "first_seen": "2026-11-12",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -373,7 +355,7 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-21",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -624,10 +606,10 @@
     "pay_min": 120000,
     "pay_max": 196000,
     "pay_period": "year",
-    "first_seen": "2026-12-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "FIS",
@@ -679,24 +661,6 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-07",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
-    "firm": "HPE",
-    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
-    "title": "Business Systems & Data Engineer",
-    "location": "Chippewa Falls, Wisconsin, United States of America",
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
-    "source": "phenom",
-    "posted_date": "2026-11-17",
-    "metro": "Other US",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-18",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -888,16 +852,16 @@
     "location": "US - Remote",
     "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Data-Engineering_R35362-1",
     "source": "workday",
-    "posted_date": "2026-11-20",
+    "posted_date": "2026-11-21",
     "metro": "Remote (US)",
     "sector": "Finance",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Allstate",
@@ -1441,24 +1405,6 @@
   },
   {
     "firm": "NVIDIA",
-    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Data-Application-Engineer--Enterprise-Data-Management_JR2024551",
-    "title": "Data Application Engineer, Enterprise Data Management",
-    "location": "US, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Data-Application-Engineer--Enterprise-Data-Management_JR2024551",
-    "source": "workday",
-    "posted_date": "2026-11-26",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-09-27",
-    "is_new": false
-  },
-  {
-    "firm": "NVIDIA",
     "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2013016",
     "title": "Product Data Operations Engineering Systems Analyst",
     "location": "US, CA, Santa Clara",
@@ -1470,10 +1416,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-26",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "NVIDIA",
@@ -1488,10 +1434,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "OpenAI",
@@ -1638,24 +1584,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "Reflection AI",
-    "id": "ashby-reflectionai-2b0b0fbf-0e82-4212-be2e-36e4ca37756c",
-    "title": "Member of Technical Staff - Pre-Training  Data",
-    "location": "San Francisco, CA",
-    "url": "https://jobs.ashbyhq.com/reflectionai/2b0b0fbf-0e82-4212-be2e-36e4ca37756c",
-    "source": "ashby",
-    "posted_date": "2026-10-22",
-    "metro": "SF Bay Area",
-    "sector": "Startup",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-02",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Robinhood",
     "id": "gh-robinhood-8464636",
     "title": "Analytics Engineer, Finance & Strategy",
@@ -1669,7 +1597,7 @@
     "pay_max": 181000,
     "pay_period": "year",
     "first_seen": "2026-12-21",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -1873,6 +1801,24 @@
   },
   {
     "firm": "Visa",
+    "id": "wd-visa-Visa-/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W",
+    "title": "Associate Data Engineer",
+    "location": "US - Foster City, CA",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W",
+    "source": "workday",
+    "posted_date": "2026-12-03",
+    "metro": "SF Bay Area",
+    "sector": "Fintech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-09",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Visa",
     "id": "wd-visa-Visa-/job/US---Foster-City-CA/Data-Engineer_REF088064W",
     "title": "Data Engineer",
     "location": "US - Foster City, CA",
@@ -1884,10 +1830,10 @@
     "pay_min": 101800,
     "pay_max": 158100,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Flexport",
