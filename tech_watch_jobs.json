@@ -120,10 +120,10 @@
     "pay_min": 136749,
     "pay_max": 218798,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-02",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "LPL Financial",
@@ -192,10 +192,46 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-12-15",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Freewheel_R450523",
+    "title": "Data Engineer 3 - Freewheel",
+    "location": "VA - Reston, 11951 Freedom Dr Ste 900",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Freewheel_R450523",
+    "source": "workday",
+    "posted_date": "2026-12-12",
+    "metro": "DC / Virginia",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-18",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Reston--VA---Hybrid---Freewheel_R450339",
+    "title": "Data Engineer 3 - Reston, VA - Hybrid - Freewheel",
+    "location": "VA - Reston, 11951 Freedom Dr Ste 900",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-3---Reston--VA---Hybrid---Freewheel_R450339",
+    "source": "workday",
+    "posted_date": "2026-12-14",
+    "metro": "DC / Virginia",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-18",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Apple",
@@ -340,6 +376,24 @@
     "orig_first_seen": null,
     "first_seen": "2026-09-27",
     "is_new": false
+  },
+  {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/NY---New-York-1407-Broadway-Floor-12/Big-Data-Engineer_R450194",
+    "title": "Big Data Engineer - NYC - Freewheel",
+    "location": "NY - New York, 1407 Broadway Floor 12",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Big-Data-Engineer_R450194",
+    "source": "workday",
+    "posted_date": "2026-12-15",
+    "metro": "NYC Area",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-11",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "FanDuel",
@@ -552,10 +606,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-09-27",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-09-27",
+    "is_new": false
   },
   {
     "firm": "MotherDuck",
@@ -684,6 +738,24 @@
     "is_new": false
   },
   {
+    "firm": "Comcast",
+    "id": "wd-comcast-Comcast_Careers-/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Engineer-3---Data-Analytics---Business-Intelligence_R447179",
+    "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
+    "location": "PA - Philadelphia, 1701 John F Kennedy Blvd",
+    "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Engineer-3---Data-Analytics---Business-Intelligence_R447179",
+    "source": "workday",
+    "posted_date": "2026-12-16",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-12-11",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "FIS",
     "id": "wd-fis-SearchJobs-/job/IND-PUNE-FL7/Data-Engineer---Analytics-Engineering--DBT--Airflow--AWS---SQL-_JR0310491",
     "title": "Data Engineer \u2013 Analytics Engineering (DBT, Airflow, AWS & SQL)",
@@ -751,6 +823,24 @@
     "pay_max": null,
     "pay_period": null,
     "first_seen": "2026-12-07",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
+    "firm": "HPE",
+    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
+    "title": "Business Systems & Data Engineer",
+    "location": "Chippewa Falls, Wisconsin, United States of America",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
+    "source": "phenom",
+    "posted_date": "2026-11-17",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": null,
+    "pay_max": null,
+    "pay_period": null,
+    "first_seen": "2026-11-18",
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
@@ -1254,10 +1344,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-16",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-16",
+    "is_new": false
   },
   {
     "firm": "Discord",
@@ -2064,10 +2154,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-24",
+    "is_new": false
   },
   {
     "firm": "Citi",
