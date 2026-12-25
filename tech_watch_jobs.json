@@ -1,23 +1,5 @@
 [
   {
-    "firm": "Equifax",
-    "id": "wd-equifax-External-/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
-    "title": "Software Engineer (Java and Big Data)",
-    "location": "USA - Georgia - Alpharetta - 30005",
-    "url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Software-Engineer--Java-and-Big-Data-_J00179186",
-    "source": "workday",
-    "posted_date": "2026-11-23",
-    "metro": "Atlanta",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-10-22",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Motion Recruitment",
     "id": "motion-895566",
     "title": "Data Engineer - Boston, MA \u00b7 Direct hire",
@@ -138,10 +120,10 @@
     "pay_min": 40,
     "pay_max": 66,
     "pay_period": "hour",
-    "first_seen": "2026-12-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "Harvey",
@@ -174,10 +156,10 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "first_seen": "2026-12-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-15",
+    "is_new": false
   },
   {
     "firm": "Apple",
@@ -276,7 +258,7 @@
     "location": "McLean, VA; Richmond, VA; New York, NY; Wilmington, DE",
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
     "source": "workday",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "metro": "NYC Area",
     "sector": "Finance",
     "pay_min": 179400,
@@ -702,6 +684,24 @@
     "orig_first_seen": null
   },
   {
+    "firm": "HPE",
+    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
+    "title": "Business Systems & Data Engineer",
+    "location": "Chippewa Falls, Wisconsin, United States of America",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
+    "source": "phenom",
+    "posted_date": "2026-11-17",
+    "metro": "Other US",
+    "sector": "Tech",
+    "pay_min": 65200,
+    "pay_max": 150500,
+    "pay_period": "year",
+    "first_seen": "2026-11-18",
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
+  },
+  {
     "firm": "Oracle",
     "id": "oracle-eeho.fa.us2.oraclecloud.com-336039",
     "title": "Data Migration Engineer II",
@@ -787,7 +787,7 @@
     "pay_max": 190000,
     "pay_period": "year",
     "first_seen": "2026-12-24",
-    "is_new": true,
+    "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
   },
@@ -894,10 +894,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-10-05",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-10-05",
+    "is_new": false
   },
   {
     "firm": "GitLab",
@@ -1158,16 +1158,16 @@
     "location": "SAN JOSE",
     "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Data-Warehouse-Engineer_R51065",
     "source": "workday",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "metro": "SF Bay Area",
     "sector": "Tech",
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-16",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Discord",
@@ -1272,10 +1272,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-11-17",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "Mercor",
@@ -1402,42 +1402,6 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "NVIDIA",
-    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2013016",
-    "title": "Product Data Operations Engineering Systems Analyst",
-    "location": "US, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2013016",
-    "source": "workday",
-    "posted_date": "2026-11-25",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-26",
-    "is_new": false
-  },
-  {
-    "firm": "NVIDIA",
-    "id": "wd-nvidia-NVIDIAExternalCareerSite-/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2019040",
-    "title": "Product Data Operations Engineering Systems Analyst",
-    "location": "US, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Data-Operations-Engineering-Systems-Analyst_JR2019040",
-    "source": "workday",
-    "posted_date": "2026-12-15",
-    "metro": "SF Bay Area",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-12-16",
-    "is_new": false
   },
   {
     "firm": "OpenAI",
@@ -1974,10 +1938,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "first_seen": "2026-11-24",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-11-24",
+    "is_new": false
   },
   {
     "firm": "Citi",
@@ -2140,23 +2104,5 @@
     "is_new": false,
     "repost_count": 0,
     "orig_first_seen": null
-  },
-  {
-    "firm": "U.S. Bancorp",
-    "id": "wd-usbank-US_Bank_Careers-/job/Irving-TX/Data-Engineer_2026-0035249-1",
-    "title": "Data Engineer",
-    "location": "Irving, TX",
-    "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Irving-TX/Data-Engineer_2026-0035249-1",
-    "source": "workday",
-    "posted_date": "2026-12-14",
-    "metro": "Texas",
-    "sector": "Finance",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
-    "first_seen": "2026-11-16",
-    "is_new": false
   }
 ]
