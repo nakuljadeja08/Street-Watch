@@ -138,10 +138,10 @@
     "pay_min": 40,
     "pay_max": 66,
     "pay_period": "hour",
-    "first_seen": "2026-12-17",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-17",
+    "is_new": false
   },
   {
     "firm": "Harvey",
@@ -192,10 +192,10 @@
     "pay_min": 97222,
     "pay_max": 145833,
     "pay_period": "year",
-    "first_seen": "2026-12-15",
-    "is_new": false,
     "repost_count": 0,
-    "orig_first_seen": null
+    "orig_first_seen": null,
+    "first_seen": "2026-12-15",
+    "is_new": false
   },
   {
     "firm": "Apple",
@@ -738,24 +738,6 @@
     "orig_first_seen": null
   },
   {
-    "firm": "HPE",
-    "id": "phenom-careers.hpe.com-HPE1US1214711EXTERNALENUS",
-    "title": "Business Systems & Data Engineer",
-    "location": "Chippewa Falls, Wisconsin, United States of America",
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Business-Systems---Data-Engineer_1214711-2",
-    "source": "phenom",
-    "posted_date": "2026-11-17",
-    "metro": "Other US",
-    "sector": "Tech",
-    "pay_min": null,
-    "pay_max": null,
-    "pay_period": null,
-    "first_seen": "2026-11-18",
-    "is_new": false,
-    "repost_count": 0,
-    "orig_first_seen": null
-  },
-  {
     "firm": "Oracle",
     "id": "oracle-eeho.fa.us2.oraclecloud.com-336039",
     "title": "Data Migration Engineer II",
@@ -948,10 +930,10 @@
     "pay_min": null,
     "pay_max": null,
     "pay_period": null,
-    "repost_count": 0,
-    "orig_first_seen": null,
     "first_seen": "2026-10-05",
-    "is_new": false
+    "is_new": false,
+    "repost_count": 0,
+    "orig_first_seen": null
   },
   {
     "firm": "GitLab",
